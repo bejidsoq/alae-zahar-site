@@ -66,6 +66,8 @@ h2{font-size:clamp(34px,5.2vw,58px)}
 .topbar-right{display:flex;align-items:center;gap:16px}
 .top-phone{font-size:14px;font-weight:600;color:var(--ink);text-decoration:none;white-space:nowrap}
 .top-phone:hover{color:var(--gold)}
+.top-wa{width:42px;height:42px;border-radius:50%;background:var(--wa);color:#fff;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;flex-shrink:0;transition:background .2s}
+.top-wa:hover{background:var(--wa-dark)}
 .btn-sm{min-height:42px;padding:9px 18px;font-size:14px}
 @media(max-width:940px){.topnav{order:3;flex-basis:100%;flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px}.topnav a{white-space:nowrap}.top-phone{display:none}}
 
@@ -209,9 +211,17 @@ section.block{padding:72px 0;border-bottom:1px solid var(--line)}
 .contact-lines a{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:15px 2px;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600;min-height:52px}
 .contact-lines a span{color:var(--muted);font-weight:500;font-size:14px}
 .contact-lines a:hover{color:var(--gold)}
-form{background:var(--card);border:1px solid var(--line2);border-radius:var(--radius);padding:34px}
-@media(max-width:560px){form{padding:24px 18px}}
-form h3{margin:0 0 22px;font-size:26px;font-weight:600;letter-spacing:-.02em}
+.resa-card{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);background:var(--card);border:1px solid var(--line2);border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(23,21,15,.10)}
+.resa-form-wrap{padding:44px 46px 40px}
+.resa-title{margin:8px 0 8px;font-size:30px;font-weight:600;letter-spacing:-.02em}
+.resa-sub{color:var(--muted);font-size:15px;line-height:1.6;margin:0 0 26px}
+.resa-photo{position:relative;min-height:520px;background:#14120d}
+.resa-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block}
+.resa-caption{position:absolute;left:0;right:0;bottom:0;margin:0;padding:64px 28px 24px;color:#fff;background:linear-gradient(180deg,rgba(10,9,6,0),rgba(10,9,6,.82))}
+.resa-caption b{display:block;font-family:var(--cinzel);font-size:17px;letter-spacing:.26em;text-transform:uppercase}
+.resa-caption span{display:block;margin-top:6px;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+@media(max-width:900px){.resa-card{grid-template-columns:1fr}.resa-photo{min-height:0;aspect-ratio:16/10}.resa-form-wrap{padding:32px 26px 30px}}
+form{padding:0}
 fieldset{border:0;margin:0 0 20px;padding:0}
 legend{font-weight:600;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);padding:0;margin-bottom:11px}
 .pills{display:flex;flex-wrap:wrap;gap:9px}
@@ -296,6 +306,7 @@ details.conditions[open] summary span{transform:rotate(45deg)}
     </nav>
     <div class="topbar-right">
       <a class="top-phone" href="tel:+212625806881">06 25 80 68 81</a>
+      <a class="top-wa" href="https://wa.me/212625806881" target="_blank" rel="noopener" aria-label="WhatsApp — 06 25 80 68 81"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2.6 22l5-1.3A10 10 0 1 0 12 2zm5.2 14a2 2 0 0 1-1.5 1.1c-.4.1-.9.2-1.3 0l-.3-.1a10 10 0 0 1-2.8-1.7 10.4 10.4 0 0 1-2-2.4c-.2-.4-.4-.7-.2-1.1l.4-.9c.1-.2.2-.2.4-.2h.6c.2 0 .4 0 .6.4l.9 2.2c.1.2.1.4 0 .6l-.4.6c-.1.2-.3.4-.1.6a8.2 8.2 0 0 0 3.7 2.3c.3.1.5 0 .6-.2l1-1.5c.2-.3.1-.5-.1-.6z"/></svg></a>
       <a class="btn btn-dark btn-sm" href="#reservation">Réserver</a>
     </div>
   </div>
@@ -530,12 +541,12 @@ details.conditions[open] summary span{transform:rotate(45deg)}
     </div>
 
     <div id="reservation" class="reveal" style="margin-top:52px;scroll-margin-top:88px">
-      <figure class="resa-teaser reveal" style="margin-bottom:36px">
-        <img src="assets/insta-slide2.jpg" alt="Alae Zahar en live — l'ambiance de vos événements" loading="eager" style="width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:var(--radius);filter:saturate(.9)">
-        <figcaption style="margin-top:10px;text-align:center;color:var(--muted);font-size:14px;font-style:italic">« L'ambiance unique d'un live Alae Zahar » — réservez votre date ci-dessous</figcaption>
-      </figure>
+     <div class="resa-card">
+      <div class="resa-form-wrap">
       <form id="resa-form" novalidate>
-        <h3>Demande de réservation</h3>
+        <p class="kicker"><b>06</b> &nbsp;Réservation</p>
+        <h3 class="resa-title">Bloquez votre date.</h3>
+        <p class="resa-sub">Quelques informations, une minute — la demande arrive directement chez Alae.</p>
         <fieldset>
           <legend>Type d’événement</legend>
           <div class="pills">
@@ -568,6 +579,12 @@ details.conditions[open] summary span{transform:rotate(45deg)}
           <button type="button" class="btn btn-line" id="resa-reset">Faire une autre demande</button>
         </div>
       </div>
+      </div>
+      <figure class="resa-photo">
+        <img src="assets/reservation-stage.jpg" alt="Alae Zahar en live, micro à la main, chapeau et kimono sur scène">
+        <figcaption class="resa-caption"><b>Alae Zahar</b><span>Live · votre soirée commence ici</span></figcaption>
+      </figure>
+     </div>
     </div>
   </div>
 </section>
