@@ -3,530 +3,536 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Alae Zahar – Live music · Réservations</title>
-<meta name="description" content="Alae Zahar, chanteur et guitariste basé à Rabat : flamenco, andalou, chaâbi, raï, rumba et oriental pour mariages, événements d’entreprise, hôtels et lounges. Réservez votre date.">
-<meta name="theme-color" content="#0b0b0e">
-<meta property="og:title" content="Alae Zahar – Live music · Réservations">
-<meta property="og:description" content="Flamenco · Andalou · Chaâbi · Raï · Rumba · Oriental. Mariages, événements, hôtels. WhatsApp 06 25 80 68 81.">
-<meta property="og:image" content="assets/couverture.jpg">
+<title>Alae Zahar — Chanteur · Guitariste · Live, Rabat</title>
+<meta name="description" content="Alae Zahar, chanteur et guitariste live basé à Rabat : flamenco, andalou, chaâbi, raï, rumba et oriental pour mariages, événements d’entreprise, hôtels et lounges. Écoutez-le en live, voyez où il joue cette semaine, réservez votre date.">
+<meta name="theme-color" content="#121008">
+<meta property="og:title" content="Alae Zahar — Chanteur · Guitariste · Live">
+<meta property="og:description" content="Flamenco · Andalou · Chaâbi · Raï · Rumba · Oriental. Écoutez en live, retrouvez-le cette semaine, réservez votre date. WhatsApp 06 25 80 68 81.">
+<meta property="og:image" content="assets/hero-bw.jpg">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500;1,700;1,900&family=Great+Vibes&family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Cinzel:wght@600;700&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#0b0b0e; --bg2:#101016; --card:#14141b; --card2:#1a1a22;
-  --line:rgba(255,255,255,.09); --line2:rgba(255,255,255,.16);
-  --gold:#d4af6a; --gold2:#e9c46a; --gold-dim:#9c7f4a;
-  --text:#f5f1e8; --muted:#a8a29a; --muted2:#7d786f;
-  --wa:#25d366;
-  --serif:'Playfair Display',Georgia,serif;
+  --paper:#f4f1ea; --paper2:#ece7db; --card:#fffdf8;
+  --ink:#17150f; --ink2:#3b382e; --muted:#76705f; --faint:#a39d8b;
+  --line:#ddd6c4; --line2:#c9c1a8;
+  --gold:#8a6d2f; --gold2:#b08d3e; --gold-soft:#e7dcc0;
+  --wa:#1faa55; --wa-dark:#128c7e;
   --sans:'Inter',system-ui,-apple-system,sans-serif;
-  --script:'Great Vibes',cursive;
-  --max:1220px; --radius:20px;
-  --shadow:0 30px 80px rgba(0,0,0,.55);
+  --cinzel:'Cinzel',serif; --serif:'Playfair Display',Georgia,serif;
+  --max:1120px; --radius:14px;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
 img,video{max-width:100%}
-a{color:var(--gold2)}
+a{color:var(--gold)}
 button{font:inherit}
 [hidden]{display:none!important}
-::selection{background:var(--gold);color:#141005}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
-.eyebrow{display:inline-flex;align-items:center;gap:12px;text-transform:uppercase;letter-spacing:.28em;font-size:12px;font-weight:700;color:var(--gold)}
-.eyebrow::before{content:"";width:36px;height:1px;background:var(--gold)}
-h1,h2,h3{font-family:var(--serif);margin:0;font-weight:900;line-height:1.02;letter-spacing:-.01em}
-h2{font-size:clamp(36px,5vw,58px)}
-h2 em,h1 em{font-style:italic;font-weight:700;color:var(--gold2)}
-.lead{color:var(--muted);font-size:18px;line-height:1.65}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:14px 28px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .25s ease,background .25s ease,color .25s ease,border-color .25s ease}
-.btn:active{transform:scale(.98)}
-.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1a1305}
-.btn-gold:hover{background:linear-gradient(135deg,#f5d67b,var(--gold2))}
-.btn-ghost{background:rgba(255,255,255,.04);color:var(--text);border-color:var(--line2);backdrop-filter:blur(8px)}
-.btn-ghost:hover{border-color:var(--gold);color:var(--gold2)}
-.btn-wa{background:var(--wa);color:#06280f;width:100%}
-.btn-wa:hover{background:#3be076}
+::selection{background:var(--gold);color:#fff}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
+section[id]{scroll-margin-top:88px}
+.kicker{font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.kicker b{color:var(--gold);font-weight:700}
+h1,h2{margin:0;font-weight:600;letter-spacing:-.03em;line-height:.98}
+h2{font-size:clamp(34px,5.2vw,58px)}
+.lead{color:var(--ink2);font-size:18px;line-height:1.65}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:13px 24px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--ink);transition:background .2s,color .2s,border-color .2s;cursor:pointer}
+.btn-dark{background:var(--ink);color:var(--paper)}
+.btn-dark:hover{background:#000}
+.btn-line{background:transparent;color:var(--ink);border-color:var(--line2)}
+.btn-line:hover{border-color:var(--ink)}
+.btn-gold{background:var(--gold);border-color:var(--gold);color:#fff}
+.btn-gold:hover{background:#755a24}
+.btn-wa{background:var(--wa);border-color:var(--wa);color:#fff;width:100%}
+.btn-wa:hover{background:var(--wa-dark);border-color:var(--wa-dark)}
+.arrow-link{display:inline-flex;align-items:center;gap:7px;font-weight:600;text-decoration:none;color:var(--ink)}
+.arrow-link:hover{color:var(--gold)}
 
-/* ---------- header ---------- */
-header{position:fixed;inset:0 0 auto 0;z-index:50;background:linear-gradient(to bottom,rgba(11,11,14,.92),rgba(11,11,14,.72));backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.hdr{display:flex;align-items:center;justify-content:space-between;gap:16px 28px;min-height:76px;padding-top:10px;padding-bottom:10px;flex-wrap:wrap}
-.logo{display:flex;flex-direction:column;align-items:center;gap:1px;color:var(--text);text-decoration:none;line-height:1}
-.logo svg{flex-shrink:0}
-.logo-name{font-family:'Cinzel',serif;font-weight:700;letter-spacing:.2em;font-size:15px;padding-left:.2em;white-space:nowrap}
-.logo-sub{font-size:7.5px;font-weight:600;letter-spacing:.44em;padding-left:.44em;color:var(--gold-dim);text-transform:uppercase;margin-top:3px}
-nav.main{display:flex;flex-wrap:wrap;gap:4px 6px;align-items:center}
-nav.main a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:600;letter-spacing:.04em;padding:10px 13px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center;transition:color .2s,background .2s}
-nav.main a:hover{color:var(--text);background:rgba(255,255,255,.06)}
-.hdr-right{display:flex;align-items:center;gap:14px}
-.phone{display:flex;flex-direction:column;line-height:1.2;color:var(--text);text-decoration:none}
-.phone small{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted2)}
-.phone b{font-size:15px;letter-spacing:.02em}
-.btn-sm{min-height:44px;padding:10px 20px;font-size:14px}
-@media(max-width:900px){nav.main{order:3;flex-basis:100%;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap;padding-bottom:2px}nav.main a{white-space:nowrap}.phone{display:none}}
-@media(max-width:480px){.hdr-right .btn{padding:10px 14px;font-size:13px}}
+/* ---------- top bar ---------- */
+.topbar{position:fixed;inset:0 0 auto 0;z-index:60;background:rgba(244,241,234,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;justify-content:space-between;gap:14px 24px;min-height:64px;padding-top:8px;padding-bottom:8px}
+.brand{display:flex;flex-direction:column;align-items:flex-start;gap:1px;text-decoration:none;color:var(--ink);line-height:1}
+.brand .logo-name{font-family:var(--cinzel);font-weight:700;letter-spacing:.2em;font-size:15px;padding-left:.2em}
+.brand .logo-sub{font-size:8px;font-weight:600;letter-spacing:.42em;padding-left:.42em;color:var(--gold);text-transform:uppercase;margin-top:3px}
+.topnav{display:flex;flex-wrap:wrap;gap:2px 4px;align-items:center}
+.topnav a{color:var(--ink2);text-decoration:none;font-size:14px;font-weight:500;padding:10px 12px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+.topnav a:hover{background:var(--paper2);color:var(--ink)}
+.topnav a b{color:var(--gold);font-weight:600;margin-right:5px;font-size:11px;letter-spacing:.08em}
+.topbar-right{display:flex;align-items:center;gap:16px}
+.top-phone{font-size:14px;font-weight:600;color:var(--ink);text-decoration:none;white-space:nowrap}
+.top-phone:hover{color:var(--gold)}
+.btn-sm{min-height:42px;padding:9px 18px;font-size:14px}
+@media(max-width:940px){.topnav{order:3;flex-basis:100%;flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px}.topnav a{white-space:nowrap}.top-phone{display:none}}
 
 /* ---------- hero ---------- */
-.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:140px 0 0;overflow:hidden}
-.hero-bg{position:absolute;inset:0}
-.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 22%;filter:saturate(.92) contrast(1.05)}
-.hero-bg::after{content:"";position:absolute;inset:0;background:
-  linear-gradient(to top,var(--bg) 4%,rgba(11,11,14,.55) 42%,rgba(11,11,14,.28) 70%,rgba(11,11,14,.55)),
-  linear-gradient(100deg,rgba(11,11,14,.82) 0%,rgba(11,11,14,.35) 55%,rgba(11,11,14,.15))}
-.hero-inner{position:relative;width:100%;padding-bottom:56px}
-.hero-badge{display:inline-flex;align-items:center;gap:10px;background:rgba(11,11,14,.55);border:1px solid var(--line2);backdrop-filter:blur(8px);border-radius:999px;padding:9px 18px;font-size:13px;font-weight:600;letter-spacing:.06em;color:var(--gold2);text-transform:uppercase}
-.hero-badge i{width:7px;height:7px;border-radius:50%;background:var(--wa);display:inline-block;box-shadow:0 0 0 4px rgba(37,211,102,.18);animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}
-.hero h1{font-size:clamp(52px,9.5vw,124px);text-transform:uppercase;margin-top:26px;text-shadow:0 8px 40px rgba(0,0,0,.5)}
-section[id]{scroll-margin-top:96px}
-.hero p{max-width:600px;margin:24px 0 0;color:#d8d3c8;font-size:clamp(17px,2vw,20px);line-height:1.6}
-.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
-.hero-stats{display:flex;flex-wrap:wrap;gap:0;margin-top:48px;border-top:1px solid var(--line2);padding-top:26px;max-width:820px}
-.hstat{padding-right:34px;margin-right:34px;border-right:1px solid var(--line)}
-.hstat:last-child{border-right:0;margin-right:0;padding-right:0}
-.hstat b{display:block;font-family:var(--serif);font-size:30px;color:var(--text)}
-.hstat span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-@media(max-width:640px){.hstat{padding-right:18px;margin-right:18px}.hstat b{font-size:23px}}
+.hero{padding:148px 0 54px;border-bottom:1px solid var(--line)}
+.hero-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:22px 40px}
+.hero-role{font-size:clamp(16px,2.2vw,21px);color:var(--ink2);font-weight:500;letter-spacing:.01em;margin-top:14px}
+.hero-role .gold{color:var(--gold);font-weight:600}
+.hero h1{font-size:clamp(58px,11vw,138px);font-weight:600}
+.hero h1 .thin{color:var(--faint)}
+.hero-side{max-width:330px;display:flex;flex-direction:column;gap:16px}
+.next-gig{border:1px solid var(--line2);border-radius:var(--radius);padding:16px 18px;background:var(--card)}
+.next-gig .kicker{display:flex;align-items:center;gap:8px}
+.next-gig .dot{width:8px;height:8px;border-radius:50%;background:var(--wa);animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+.next-gig strong{display:block;font-size:19px;margin-top:7px;letter-spacing:-.01em}
+.next-gig span{color:var(--muted);font-size:14px}
+.hero-photo{margin-top:44px}
+.hero-photo img{width:100%;aspect-ratio:21/10;object-fit:cover;object-position:center 28%;border-radius:4px;display:block;filter:saturate(.85)}
+.hero-caption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;margin-top:12px;color:var(--muted);font-size:13px}
+.hero-caption b{color:var(--ink2);font-weight:600}
 
 /* ---------- marquee ---------- */
-.marquee{background:var(--gold);color:#1a1305;overflow:hidden;padding:14px 0;transform:rotate(0deg)}
-.marquee-track{display:flex;gap:0;width:max-content;animation:scroll 26s linear infinite;font-family:var(--serif);font-weight:900;font-style:italic;font-size:20px;text-transform:uppercase;letter-spacing:.04em;white-space:nowrap}
-.marquee-track span{padding:0 18px}
-.marquee-track i{font-style:normal;font-size:13px;align-self:center}
+.marquee{border-bottom:1px solid var(--line);overflow:hidden;padding:13px 0;background:var(--paper)}
+.marquee-track{display:flex;width:max-content;animation:scroll 30s linear infinite;font-family:var(--serif);font-style:italic;font-size:19px;color:var(--ink2);white-space:nowrap}
+.marquee-track span{padding:0 14px}
+.marquee-track i{font-style:normal;color:var(--gold);font-size:12px;align-self:center}
 @keyframes scroll{to{transform:translateX(-50%)}}
 
 /* ---------- sections ---------- */
-section{padding:110px 0}
-.sec-head{max-width:720px;display:flex;flex-direction:column;gap:16px;margin-bottom:52px}
-.sec-head p{margin:0}
+section.block{padding:88px 0;border-bottom:1px solid var(--line)}
+.sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px 40px;margin-bottom:42px}
+.sec-head .intro{max-width:560px}
+.sec-head p{margin:14px 0 0}
 
-/* events list */
-.ev-list{border-top:1px solid var(--line)}
-.ev-row{display:grid;grid-template-columns:70px 1fr auto;gap:16px 28px;align-items:center;padding:28px 8px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--text);transition:background .25s,padding .25s}
-.ev-row:hover{background:rgba(212,175,106,.05);padding-left:20px}
-.ev-num{font-family:var(--serif);font-style:italic;color:var(--gold-dim);font-size:20px}
-.ev-row h3{font-size:clamp(22px,3vw,30px);font-weight:700}
-.ev-row p{margin:6px 0 0;color:var(--muted);font-size:15.5px;line-height:1.55;max-width:620px}
-.ev-arrow{width:48px;height:48px;border-radius:50%;border:1px solid var(--line2);display:flex;align-items:center;justify-content:center;color:var(--gold2);flex-shrink:0;transition:background .25s,transform .25s}
-.ev-row:hover .ev-arrow{background:var(--gold);color:#1a1305;transform:rotate(-35deg)}
-@media(max-width:600px){.ev-row{grid-template-columns:44px 1fr}.ev-arrow{display:none}}
+/* ---------- live list (tracklist) ---------- */
+.live-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:44px;align-items:start}
+@media(max-width:900px){.live-grid{grid-template-columns:1fr}}
+.tracklist{border-top:1px solid var(--ink)}
+.track{display:grid;grid-template-columns:44px 1fr auto auto;gap:16px;align-items:center;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:17px 10px;min-height:64px;cursor:pointer;color:var(--ink);transition:background .18s,padding-left .18s}
+.track:hover{background:var(--paper2);padding-left:18px}
+.track .no{font-size:13px;color:var(--gold);font-weight:600;letter-spacing:.06em}
+.track .t-title{font-size:19px;font-weight:600;letter-spacing:-.01em;display:block}
+.track .t-sub{display:block;color:var(--muted);font-size:13.5px;margin-top:2px}
+.track .t-meta{text-align:right;color:var(--muted);font-size:13px;white-space:nowrap}
+.track .play{width:38px;height:38px;border-radius:50%;border:1px solid var(--line2);display:flex;align-items:center;justify-content:center;color:var(--gold);flex-shrink:0;transition:background .2s,color .2s,border-color .2s}
+.track:hover .play,.track.active .play{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.track.active{background:var(--gold-soft)}
+@media(max-width:540px){.track{grid-template-columns:34px 1fr auto}.track .t-meta{display:none}}
+.player{position:sticky;top:96px}
+@media(max-width:900px){.player{position:static}}
+.player-frame{position:relative;aspect-ratio:9/12;max-height:560px;width:100%;border-radius:6px;overflow:hidden;background:#111}
+.player-frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.player-panel{border:1px solid var(--line2);border-radius:var(--radius);background:var(--card);padding:18px 20px;margin-top:14px}
+.player-panel strong{font-size:18px;display:block;letter-spacing:-.01em}
+.player-panel p{color:var(--muted);font-size:14px;line-height:1.55;margin:6px 0 14px}
+.sound-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.sound-btn{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line2);background:var(--paper);border-radius:999px;padding:10px 18px;min-height:44px;font-weight:600;font-size:14px;cursor:pointer;color:var(--ink)}
+.sound-btn[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#fff}
+.eq{display:none;align-items:flex-end;gap:2.5px;height:14px}
+.eq i{width:3px;background:var(--gold);border-radius:2px;animation:eq 1s ease-in-out infinite}
+.eq i:nth-child(2){animation-delay:.25s}.eq i:nth-child(3){animation-delay:.5s}
+@keyframes eq{0%,100%{height:5px}50%{height:14px}}
+.sound-on .eq{display:inline-flex}
+.list-hint{color:var(--muted);font-size:13.5px;margin-top:16px}
 
-/* artist */
-#groupe{background:linear-gradient(to bottom,var(--bg),var(--bg2) 30%,var(--bg2) 70%,var(--bg))}
-.artist-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:64px;align-items:center}
-@media(max-width:900px){.artist-grid{grid-template-columns:1fr}}
-.artist-photo{position:relative}
-.artist-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--radius);display:block;filter:contrast(1.06)}
-.artist-photo::after{content:"";position:absolute;inset:16px -16px -16px 16px;border:1px solid var(--gold-dim);border-radius:var(--radius);z-index:-1;opacity:.55}
-.artist-card{position:absolute;left:-14px;bottom:26px;background:rgba(15,15,20,.88);border:1px solid var(--line2);backdrop-filter:blur(10px);border-radius:16px;padding:16px 20px;box-shadow:var(--shadow)}
-.artist-card b{font-family:var(--serif);font-size:20px;display:block}
-.artist-card span{color:var(--gold2);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
-.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:4px}
-.chip{padding:8px 16px;border-radius:999px;border:1px solid var(--line2);color:var(--muted);font-size:14px;font-weight:600;background:rgba(255,255,255,.03)}
-.chip:hover{color:var(--gold2);border-color:var(--gold-dim)}
-.stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:8px}
-@media(max-width:560px){.stat-grid{grid-template-columns:1fr 1fr}}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
-.stat b{font-family:var(--serif);font-size:32px;color:var(--gold2);display:block}
-.stat span{color:var(--muted);font-size:14px}
+/* ---------- about ---------- */
+.about-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px;align-items:start}
+@media(max-width:900px){.about-grid{grid-template-columns:1fr}}
+.about-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px;display:block}
+.photo-note{display:flex;justify-content:space-between;gap:16px;margin-top:12px;color:var(--muted);font-size:13px}
+.photo-note b{color:var(--ink2)}
+.about-words{font-family:var(--serif);font-style:italic;font-size:clamp(26px,3.4vw,38px);line-height:1.3;color:var(--ink2);margin:26px 0 22px}
+.about-words .gold{color:var(--gold)}
+.facts{border-top:1px solid var(--ink)}
+.fact{display:flex;justify-content:space-between;gap:20px;padding:15px 2px;border-bottom:1px solid var(--line);font-size:15px}
+.fact span{color:var(--muted)}
+.fact b{font-weight:600;text-align:right}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
+.chip{padding:8px 15px;border-radius:999px;border:1px solid var(--line2);font-size:14px;font-weight:500;color:var(--ink2);background:var(--card)}
 
-/* videos */
-#videos{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.main-video{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:24px;background:#000;border:1px solid var(--line2);box-shadow:var(--shadow);display:block}
-.filters{display:flex;flex-wrap:wrap;gap:10px;margin:36px 0 26px}
-.fbtn{background:transparent;color:var(--muted);border:1px solid var(--line2);border-radius:999px;padding:11px 20px;min-height:44px;font-weight:600;font-size:14.5px;cursor:pointer;transition:all .2s}
-.fbtn:hover{color:var(--text);border-color:var(--gold)}
-.fbtn[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#1a1305}
-.vgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
-.vcard{position:relative;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#000;border:1px solid var(--line);cursor:pointer}
-.vcard video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
-.vcard:hover video{transform:scale(1.05)}
-.vcard-overlay{position:absolute;inset:auto 0 0 0;padding:76px 20px 20px;background:linear-gradient(to top,rgba(0,0,0,.92),rgba(0,0,0,0));display:flex;flex-direction:column;gap:7px}
-.vcard-cat{align-self:flex-start;background:var(--gold);color:#1a1305;font-weight:700;font-size:11px;letter-spacing:.08em;text-transform:uppercase;padding:5px 11px;border-radius:999px}
-.vcard-overlay strong{font-family:var(--serif);font-size:24px;color:#fff}
-.vcard-overlay p{margin:0;color:#cfc9bc;font-size:14px;line-height:1.5}
-.vcard-link{color:var(--gold2);font-weight:700;font-size:14.5px;min-height:44px;display:inline-flex;align-items:center;text-decoration:none}
-.vcard-link:hover{color:#f5d67b}
-.sound-btn{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(10,10,12,.55);backdrop-filter:blur(6px);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:2}
-.sound-btn[aria-pressed="true"]{background:var(--gold);color:#1a1305;border-color:var(--gold)}
-.vcard[hidden]{display:none}
+/* ---------- weekly gigs ---------- */
+#agenda{background:var(--paper2)}
+.gigs{border-top:1px solid var(--ink)}
+.gig-row{display:grid;grid-template-columns:76px 1.2fr 1fr auto;gap:18px;align-items:center;padding:19px 10px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.gig-row:hover{background:rgba(255,253,248,.7)}
+.gig-date{font-family:var(--serif);font-style:italic;font-size:20px;color:var(--gold)}
+.gig-venue{font-size:19px;font-weight:600;letter-spacing:-.01em}
+.gig-city{color:var(--muted);font-size:15px}
+.gig-link{font-weight:600;font-size:14px;color:var(--gold);white-space:nowrap}
+@media(max-width:640px){.gig-row{grid-template-columns:64px 1fr auto}.gig-city{display:none}}
+.reassure{margin-top:28px;border:1px solid var(--gold);background:var(--card);border-radius:var(--radius);padding:22px 24px;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between}
+.reassure p{margin:0;font-size:16.5px;line-height:1.6;max-width:640px}
+.reassure p b{color:var(--gold)}
 
-/* formules */
-.price-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;align-items:stretch}
-.plan{border:1px solid var(--line);border-radius:26px;padding:38px 34px;display:flex;flex-direction:column;gap:18px;background:var(--card);position:relative}
-.plan h3{font-size:29px}
-.plan p{color:var(--muted);line-height:1.6;margin:0;font-size:16px}
-.plan .price{font-family:var(--serif);font-size:34px;font-weight:900}
-.plan .price small{display:block;font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted2);margin-bottom:6px}
-.plan ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:13px;font-size:15.5px;color:#ddd8cd;flex:1}
-.plan li{display:flex;gap:11px;align-items:flex-start}
-.plan li svg{flex-shrink:0;margin-top:2px;color:var(--gold2)}
-.plan.featured{background:linear-gradient(165deg,#211a0d,#14141b 55%);border-color:var(--gold-dim);box-shadow:0 0 0 1px rgba(212,175,106,.25),var(--shadow)}
-.plan .tag{align-self:flex-start;background:var(--gold);color:#1a1305;font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:7px 14px;border-radius:999px}
-.plan .btn{width:100%}
-.note{text-align:center;color:var(--muted2);font-size:14px;margin-top:26px}
+/* ---------- formules ---------- */
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}
+.plan{border:1px solid var(--line2);border-radius:var(--radius);padding:32px 30px;display:flex;flex-direction:column;gap:16px;background:var(--card)}
+.plan h3{margin:0;font-size:24px;letter-spacing:-.02em;font-weight:600}
+.plan p{color:var(--muted);line-height:1.6;margin:0;font-size:15.5px}
+.plan .price{font-size:36px;font-weight:600;letter-spacing:-.03em}
+.plan .price small{display:block;font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:5px}
+.plan ul{margin:4px 0 0;padding:16px 0 0;list-style:none;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:11px;font-size:15px;flex:1}
+.plan li{display:flex;gap:10px;align-items:flex-start}
+.plan li svg{color:var(--gold);flex-shrink:0;margin-top:2px}
+.plan .btn{width:100%;margin-top:6px}
+.plan.featured{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.plan.featured p{color:#b9b29e}.plan.featured ul{border-color:#35322a}.plan.featured .price{color:#fff}
+.plan .tag{align-self:flex-start;background:var(--gold);color:#fff;font-weight:600;font-size:11px;letter-spacing:.14em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+.plans-note{color:var(--muted);font-size:14px;margin-top:22px}
 
-/* agenda */
-#agenda{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.agenda-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:26px;align-items:start}
-@media(max-width:900px){.agenda-grid{grid-template-columns:1fr}}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:34px}
-.panel-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:20px}
-.panel-head h3{font-size:27px}
-.live-badge{background:var(--gold);color:#1a1305;font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:7px 13px;border-radius:999px;display:inline-flex;gap:7px;align-items:center}
-.live-badge i{width:7px;height:7px;border-radius:50%;background:#7a1f1f;display:inline-block;animation:pulse 1.6s infinite}
-.gig{display:flex;gap:16px;align-items:center;background:var(--card2);border:1px solid var(--line);border-radius:18px;padding:15px 18px;margin-bottom:11px}
-.gig-day{flex-shrink:0;width:60px;height:54px;border-radius:14px;background:var(--gold);color:#1a1305;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-weight:900;font-size:19px;text-transform:uppercase}
-.gig strong{font-size:17.5px;display:block}
-.gig span{color:var(--muted);font-size:14px}
-.panel .fine{color:var(--muted2);font-size:13.5px;line-height:1.55;margin:14px 0 0}
+/* ---------- calendar ---------- */
+.cal-grid2{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:44px;align-items:start}
+@media(max-width:900px){.cal-grid2{grid-template-columns:1fr}}
+.cal-box{background:var(--card);border:1px solid var(--line2);border-radius:var(--radius);padding:26px}
 .cal-nav{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}
-.cal-nav h3{font-size:24px;text-align:center}
-.cal-arrow{width:46px;height:46px;border-radius:50%;border:1px solid var(--line2);background:transparent;color:var(--text);display:flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0}
-.cal-arrow:hover:not(:disabled){border-color:var(--gold);color:var(--gold2)}
+.cal-nav h3{margin:0;font-size:22px;font-weight:600;letter-spacing:-.01em;text-align:center}
+.cal-arrow{width:46px;height:46px;border-radius:50%;border:1px solid var(--line2);background:transparent;color:var(--ink);display:flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0}
+.cal-arrow:hover:not(:disabled){border-color:var(--gold);color:var(--gold)}
 .cal-arrow:disabled{opacity:.3;cursor:not-allowed}
-.cal-dow,.cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;text-align:center}
-.cal-dow{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted2);margin-bottom:8px}
-.cal-day{height:47px;border-radius:12px;border:1px solid var(--line2);background:transparent;color:var(--text);font-weight:700;font-size:15px;cursor:pointer;transition:all .15s}
-.cal-day:hover:not(:disabled){border-color:var(--gold);color:var(--gold2)}
-.cal-day.is-past{border-color:transparent;color:#4c4a44;cursor:not-allowed}
-.cal-day.is-busy{background:#5c1222;border-color:#8a2438;color:#f3c2cb;text-decoration:line-through;cursor:not-allowed}
-.cal-day.is-chosen{background:var(--gold);border-color:var(--gold);color:#1a1305}
+.cal-dow,.cal-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;text-align:center}
+.cal-dow{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);margin-bottom:8px}
+.cal-day{height:47px;border-radius:10px;border:1px solid var(--line2);background:transparent;color:var(--ink);font-weight:600;font-size:15px;cursor:pointer}
+.cal-day:hover:not(:disabled){border-color:var(--gold);color:var(--gold)}
+.cal-day.is-past{border-color:transparent;color:#c4bda7;cursor:not-allowed}
+.cal-day.is-busy{background:#f3ddd4;border-color:#e0b3a2;color:#8a3324;text-decoration:line-through;cursor:not-allowed}
+.cal-day.is-chosen{background:var(--ink);border-color:var(--ink);color:var(--paper)}
 .cal-legend{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:13.5px;color:var(--muted);margin-top:18px}
-.cal-legend i{width:15px;height:15px;border-radius:5px;display:inline-block;vertical-align:-2px;margin-right:7px}
-.cal-chosen{margin-top:18px;background:rgba(212,175,106,.1);border:1px solid var(--gold-dim);border-radius:16px;padding:15px 18px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.cal-legend i{width:14px;height:14px;border-radius:4px;display:inline-block;vertical-align:-2px;margin-right:7px}
+.cal-chosen{margin-top:18px;border:1px solid var(--gold);border-radius:12px;padding:15px 18px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;background:#fbf7ec}
 .cal-chosen span{font-weight:600}
 
-/* reservation */
-.resa-grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:56px;align-items:start}
+/* ---------- reservation ---------- */
+.resa-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:48px;align-items:start}
 @media(max-width:900px){.resa-grid{grid-template-columns:1fr}}
-.steps{list-style:none;margin:30px 0 0;padding:0;display:flex;flex-direction:column;gap:22px}
-.steps li{display:flex;gap:16px;align-items:flex-start}
-.step-n{flex-shrink:0;width:44px;height:44px;border-radius:50%;border:1px solid var(--gold-dim);color:var(--gold2);font-family:var(--serif);font-weight:900;font-size:18px;display:flex;align-items:center;justify-content:center}
-.steps strong{display:block;font-size:17px;margin-bottom:3px}
-.steps span{color:var(--muted);font-size:15px;line-height:1.5}
-.contact-box{margin-top:34px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:6px}
-.contact-box a{display:flex;align-items:center;gap:12px;color:var(--text);text-decoration:none;min-height:48px;font-weight:600}
-.contact-box a:hover{color:var(--gold2)}
-.contact-box svg{color:var(--gold2);flex-shrink:0}
-form{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:40px;box-shadow:var(--shadow)}
-@media(max-width:560px){form{padding:26px 20px}}
-form h3{font-size:29px;margin-bottom:26px}
-fieldset{border:0;margin:0 0 22px;padding:0}
-legend{font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding:0;margin-bottom:12px}
+.steps{border-top:1px solid var(--ink);margin-top:30px}
+.step{display:grid;grid-template-columns:52px 1fr;gap:16px;padding:18px 2px;border-bottom:1px solid var(--line);align-items:start}
+.step .n{font-family:var(--serif);font-style:italic;font-size:24px;color:var(--gold)}
+.step strong{display:block;font-size:17px;margin-bottom:3px}
+.step span{color:var(--muted);font-size:15px;line-height:1.55}
+.contact-lines{margin-top:26px;display:flex;flex-direction:column}
+.contact-lines a{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:15px 2px;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600;min-height:52px}
+.contact-lines a span{color:var(--muted);font-weight:500;font-size:14px}
+.contact-lines a:hover{color:var(--gold)}
+form{background:var(--card);border:1px solid var(--line2);border-radius:var(--radius);padding:34px}
+@media(max-width:560px){form{padding:24px 18px}}
+form h3{margin:0 0 22px;font-size:26px;font-weight:600;letter-spacing:-.02em}
+fieldset{border:0;margin:0 0 20px;padding:0}
+legend{font-weight:600;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);padding:0;margin-bottom:11px}
 .pills{display:flex;flex-wrap:wrap;gap:9px}
-.ev-pill{border:1px solid var(--line2);background:transparent;color:var(--muted);font-weight:600;font-size:14.5px;padding:10px 18px;border-radius:999px;min-height:44px;cursor:pointer;transition:all .18s}
-.ev-pill:hover{color:var(--text);border-color:var(--gold)}
-.ev-pill[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#1a1305}
-.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-bottom:18px}
-.field{display:flex;flex-direction:column;gap:8px;font-weight:600;font-size:14px;color:#ddd8cd}
-.field.full{margin-bottom:18px}
-input,select,textarea{background:var(--bg2);border:1px solid var(--line2);border-radius:14px;padding:13px 15px;min-height:50px;color:var(--text);font-size:16px;width:100%;color-scheme:dark}
-textarea{resize:vertical;min-height:110px}
-input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(212,175,106,.18)}
-input::placeholder,textarea::placeholder{color:#5f5a51}
-.form-note{margin:14px 0 0;font-size:13.5px;color:var(--muted2);text-align:center}
-.sent{text-align:center;padding:44px 0;display:flex;flex-direction:column;align-items:center;gap:18px}
-.sent-icon{width:82px;height:82px;border-radius:50%;background:var(--gold);color:#1a1305;display:flex;align-items:center;justify-content:center}
-.sent p{color:var(--muted);line-height:1.6;max-width:430px;margin:0}
+.ev-pill{border:1px solid var(--line2);background:transparent;color:var(--ink2);font-weight:500;font-size:14.5px;padding:10px 17px;border-radius:999px;min-height:44px;cursor:pointer}
+.ev-pill:hover{border-color:var(--ink)}
+.ev-pill[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;margin-bottom:16px}
+.field{display:flex;flex-direction:column;gap:7px;font-weight:600;font-size:13.5px;color:var(--ink2)}
+.field.full{margin-bottom:16px}
+input,select,textarea{background:var(--paper);border:1px solid var(--line2);border-radius:10px;padding:12px 14px;min-height:48px;color:var(--ink);font-size:16px;width:100%}
+textarea{resize:vertical;min-height:104px}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(138,109,47,.16)}
+input::placeholder,textarea::placeholder{color:var(--faint)}
+.form-note{margin:13px 0 0;font-size:13.5px;color:var(--muted);text-align:center}
+.sent{text-align:center;padding:36px 6px;display:flex;flex-direction:column;align-items:center;gap:16px}
+.sent-icon{width:74px;height:74px;border-radius:50%;background:var(--gold);color:#fff;display:flex;align-items:center;justify-content:center}
+.sent h3{font-size:28px}
+.sent p{color:var(--muted);line-height:1.6;max-width:420px;margin:0}
 
-/* footer */
-footer{background:#08080a;border-top:1px solid var(--line);padding:70px 0 36px}
-.foot-grid{display:flex;flex-wrap:wrap;justify-content:space-between;gap:36px}
-.foot-brand{max-width:380px;display:flex;flex-direction:column;gap:14px}
-.foot-brand p{color:var(--muted);font-size:15px;line-height:1.65;margin:0}
-.socials{display:flex;gap:11px;margin-top:6px}
-.socials a{width:48px;height:48px;border-radius:50%;border:1px solid var(--line2);color:var(--muted);display:inline-flex;align-items:center;justify-content:center;text-decoration:none;transition:all .2s}
-.socials a:hover{color:#1a1305;background:var(--gold);border-color:var(--gold)}
-.foot-nav{display:flex;flex-direction:column;gap:11px;font-size:15px}
-.foot-nav strong{color:var(--text);font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:4px}
-.foot-nav a{color:var(--muted);text-decoration:none;min-height:32px;display:inline-flex;align-items:center}
-.foot-nav a:hover{color:var(--gold2)}
-details.conditions{margin-top:44px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:0 24px}
-details.conditions summary{cursor:pointer;min-height:62px;display:flex;align-items:center;font-weight:700;font-size:16.5px;list-style:none}
+/* ---------- instagram strip ---------- */
+.insta-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.insta-card{position:relative;aspect-ratio:4/5;border-radius:6px;overflow:hidden;display:block;background:#111}
+.insta-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.9)}
+.insta-card figcaption{position:absolute;left:14px;bottom:12px;color:#fff;font-size:13px;font-weight:600;background:rgba(10,10,8,.45);backdrop-filter:blur(4px);padding:6px 11px;border-radius:999px}
+figure{margin:0}
+
+/* ---------- events (services index) ---------- */
+.ev-list{border-top:1px solid var(--ink)}
+.ev-row2{display:grid;grid-template-columns:52px 1fr auto;gap:20px;align-items:center;padding:22px 10px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.ev-row2:hover{background:var(--card);padding-left:18px;transition:padding-left .2s}
+.ev-row2 .no{font-size:13px;color:var(--gold);font-weight:600}
+.ev-row2 h3{margin:0;font-size:21px;font-weight:600;letter-spacing:-.01em}
+.ev-row2 p{margin:4px 0 0;color:var(--muted);font-size:15px;line-height:1.55;max-width:600px}
+.ev-row2 .go{color:var(--gold);font-weight:600;font-size:14px;white-space:nowrap}
+@media(max-width:600px){.ev-row2{grid-template-columns:40px 1fr}.ev-row2 .go{display:none}}
+
+/* ---------- footer ---------- */
+footer{background:var(--ink);color:#cfc9b8;padding:64px 0 32px}
+.foot-in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:36px 56px}
+.foot-brand{max-width:360px}
+.foot-brand p{font-size:15px;line-height:1.65;color:#a8a28f}
+footer .brand{color:var(--paper)}
+footer .logo-name{color:#fff}
+.socials{display:flex;gap:10px;margin-top:18px}
+.socials a{width:46px;height:46px;border-radius:50%;border:1px solid #454236;color:#cfc9b8;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+.socials a:hover{background:var(--gold);border-color:var(--gold);color:#fff}
+.foot-nav{display:flex;flex-direction:column;gap:9px;font-size:15px}
+.foot-nav strong{color:#fff;font-size:12px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:5px}
+.foot-nav a{color:#a8a28f;text-decoration:none;min-height:34px;display:inline-flex;align-items:center}
+.foot-nav a b{color:var(--gold2);font-size:11px;margin-right:7px;font-weight:600}
+.foot-nav a:hover{color:#fff}
+details.conditions{margin-top:42px;border:1px solid #454236;border-radius:var(--radius);padding:0 22px}
+details.conditions summary{cursor:pointer;min-height:60px;display:flex;align-items:center;font-weight:600;font-size:16px;color:#fff;list-style:none}
 details.conditions summary::-webkit-details-marker{display:none}
-details.conditions summary span{margin-left:auto;color:var(--gold2);font-size:24px;transition:transform .25s}
+details.conditions summary span{margin-left:auto;color:var(--gold2);font-size:22px}
 details.conditions[open] summary span{transform:rotate(45deg)}
-.cond-grid{margin:0;padding:0 0 26px;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px 32px;font-size:14px;line-height:1.6;color:var(--muted)}
-.cond-grid strong{color:var(--text);display:block;margin-bottom:4px;font-size:15px}
-.foot-bottom{border-top:1px solid var(--line);margin-top:36px;padding-top:24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;font-size:13.5px;color:var(--muted2)}
-.foot-bottom a{color:var(--muted2)}
+.cond-grid{margin:0;padding:0 0 24px;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px 30px;font-size:14px;line-height:1.6;color:#a8a28f}
+.cond-grid strong{color:#fff;display:block;margin-bottom:3px;font-size:15px}
+.foot-bottom{border-top:1px solid #333126;margin-top:34px;padding-top:22px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;font-size:13.5px;color:#8d8772}
+.foot-bottom a{color:#8d8772}
 
-/* reveal */
-.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
 .reveal.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.marquee-track{animation:none}html{scroll-behavior:auto}}
-:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.marquee-track,.eq i,.next-gig .dot{animation:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
-<header>
-  <div class="wrap hdr">
-    <a class="logo" href="#top" aria-label="Alae Zahar, accueil">
-      <svg width="62" height="32" viewBox="0 0 120 60" fill="none" stroke="#E9C46A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M38 36 C40 22, 42 12, 48 9 C52 7, 55 11, 57 15 C59 11, 62 7, 66 9 C72 12, 74 22, 76 36"/><path d="M6 36 Q57 29 108 36 Q106 45 86 46 L28 46 Q8 45 6 36 Z"/></svg>
+<div class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#top" aria-label="Alae Zahar, accueil">
+      <svg width="54" height="27" viewBox="0 0 120 60" fill="none" stroke="#8A6D2F" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M38 36 C40 22, 42 12, 48 9 C52 7, 55 11, 57 15 C59 11, 62 7, 66 9 C72 12, 74 22, 76 36"/><path d="M6 36 Q57 29 108 36 Q106 45 86 46 L28 46 Q8 45 6 36 Z"/></svg>
       <span class="logo-name">ALAE ZAHAR</span>
       <span class="logo-sub">Live Music</span>
     </a>
-    <nav class="main" aria-label="Navigation principale">
-      <a href="#videos">Live</a>
-      <a href="#groupe">L’artiste</a>
-      <a href="#formules">Formules</a>
-      <a href="#evenements">Événements</a>
-      <a href="#agenda">Agenda</a>
+    <nav class="topnav" aria-label="Navigation principale">
+      <a href="#live"><b>01</b>Live</a>
+      <a href="#artiste"><b>02</b>À propos</a>
+      <a href="#agenda"><b>03</b>En live cette semaine</a>
+      <a href="#formules"><b>04</b>Formules</a>
+      <a href="#reservation"><b>05</b>Réservation</a>
     </nav>
-    <div class="hdr-right">
-      <a class="phone" href="tel:+212625806881" aria-label="Appeler le 06 25 80 68 81"><small>Réservations</small><b>06 25 80 68 81</b></a>
-      <a class="btn btn-gold btn-sm" href="#reservation">Réserver une date</a>
+    <div class="topbar-right">
+      <a class="top-phone" href="tel:+212625806881">06 25 80 68 81</a>
+      <a class="btn btn-dark btn-sm" href="#reservation">Réserver</a>
     </div>
+  </div>
+</div>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-top">
+      <div>
+        <p class="kicker">Chanteur · Guitariste · Live performer — <b>Rabat</b></p>
+        <h1>Alae <span class="thin">Zahar</span></h1>
+        <p class="hero-role">Flamenco · Andalou · Chaâbi · Raï · Rumba · Oriental<br><span class="gold">en arabe, espagnol, anglais &amp; français</span></p>
+      </div>
+      <aside class="hero-side">
+        <div class="next-gig">
+          <span class="kicker"><span class="dot" aria-hidden="true"></span> Cette semaine en live</span>
+          <strong id="next-gig-venue">—</strong>
+          <span id="next-gig-when">Retrouvez toutes les dates ci-dessous.</span>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn btn-dark" href="#live">Écouter en live</a>
+          <a class="btn btn-line" href="#reservation">Vérifier une date</a>
+        </div>
+      </aside>
+    </div>
+    <figure class="hero-photo reveal">
+      <img src="assets/hero-bw.jpg" alt="Alae Zahar sur scène, guitare à la main, en noir et blanc">
+      <figcaption class="hero-caption"><span><b>Alae Zahar</b> — guitare &amp; voix, en live</span><span>Rabat · Maroc &amp; international · <a href="#agenda" style="color:var(--gold);font-weight:600">où le voir cette semaine →</a></span></figcaption>
+    </figure>
   </div>
 </header>
 
-<!-- HERO -->
-<section class="hero" id="top" style="padding-bottom:0">
-  <div class="hero-bg" aria-hidden="true"><img src="assets/couverture.jpg" alt=""></div>
-  <div class="wrap hero-inner">
-    <span class="hero-badge"><i></i> Disponible pour vos événements — Maroc &amp; international</span>
-    <h1>Alae <em>Zahar</em></h1>
-    <p>Chanteur &amp; guitariste live basé à Rabat. Flamenco, andalou, chaâbi, raï, rumba et oriental — chantés en arabe, espagnol, anglais et français, pour des soirées que vos invités n’oublient pas.</p>
-    <div class="hero-ctas">
-      <a class="btn btn-gold" href="#reservation">Vérifier votre date</a>
-      <a class="btn btn-ghost" href="#videos"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg> Voir en live</a>
-    </div>
-    <div class="hero-stats">
-      <div class="hstat"><b>100%</b><span>live, sans playback</span></div>
-      <div class="hstat"><b>Rabat</b><span>basé au Maroc</span></div>
-      <div class="hstat"><b>MA · Monde</b><span>déplacements</span></div>
-    </div>
-  </div>
-</section>
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee-track"></div></div>
 
-<div class="marquee" aria-hidden="true">
-  <div class="marquee-track" id="marquee-track"></div>
-</div>
-
-<!-- VIDEOS -->
-<section id="videos">
+<!-- LIVE -->
+<section class="block" id="live">
   <div class="wrap">
-    <div class="sec-head reveal" style="max-width:760px">
-      <span class="eyebrow">En live</span>
-      <h2>Écoutez <em>avant de réserver</em></h2>
-      <p class="lead">Chaque ambiance a son live. Filtrez par type d’événement, activez le son sur une vidéo, puis réservez l’ambiance qui vous ressemble.</p>
-    </div>
-    <video class="main-video reveal" src="assets/alae-zahar-live.mp4" poster="assets/couverture.jpg" controls playsinline preload="metadata" aria-label="Montage live d’Alae Zahar en concert"></video>
-    <p style="margin:14px 0 0"><a href="https://youtube.com/@zaharalae8627" style="font-weight:700;color:var(--gold2)">Toutes les vidéos sur YouTube →</a></p>
-
-    <div class="filters" role="group" aria-label="Filtrer les vidéos par ambiance">
-      <button type="button" class="fbtn" data-filter="tous" aria-pressed="true">Tout</button>
-      <button type="button" class="fbtn" data-filter="mariage" aria-pressed="false">Mariages</button>
-      <button type="button" class="fbtn" data-filter="scene" aria-pressed="false">Scène &amp; soirées</button>
-      <button type="button" class="fbtn" data-filter="acoustique" aria-pressed="false">Acoustique &amp; dîner</button>
-      <button type="button" class="fbtn" data-filter="evenement" aria-pressed="false">Événements</button>
-    </div>
-
-    <div class="vgrid" id="vgrid">
-      <article class="vcard reveal" data-cat="mariage">
-        <button type="button" class="sound-btn" aria-pressed="false" aria-label="Activer le son de la vidéo Mariage"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" fill="currentColor" stroke="none"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.6 5.4a9 9 0 0 1 0 13.2"/></svg></button>
-        <video src="assets/mariage.mp4" poster="assets/mariage.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Mariage – extrait live"></video>
-        <div class="vcard-overlay"><span class="vcard-cat">Mariages &amp; réceptions</span><strong>Mariage</strong><p>Le groupe complet pour le dîner, l’entrée des mariés et la fête, jusqu’au chaâbi.</p><a class="vcard-link" href="#reservation">Réserver cette ambiance →</a></div>
-      </article>
-      <article class="vcard reveal" data-cat="scene">
-        <button type="button" class="sound-btn" aria-pressed="false" aria-label="Activer le son de la vidéo Soirée dansante"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" fill="currentColor" stroke="none"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.6 5.4a9 9 0 0 1 0 13.2"/></svg></button>
-        <video src="assets/dansante.mp4" poster="assets/dansante.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Soirée dansante – extrait live"></video>
-        <div class="vcard-overlay"><span class="vcard-cat">Fêtes &amp; anniversaires</span><strong>Soirée dansante</strong><p>Quand la salle se lève et que les invités dansent jusqu’au matin.</p><a class="vcard-link" href="#reservation">Réserver cette ambiance →</a></div>
-      </article>
-      <article class="vcard reveal" data-cat="evenement">
-        <button type="button" class="sound-btn" aria-pressed="false" aria-label="Activer le son de la vidéo Lancement et convention"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" fill="currentColor" stroke="none"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.6 5.4a9 9 0 0 1 0 13.2"/></svg></button>
-        <video src="assets/convention.mp4" poster="assets/convention.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Lancement et convention – extrait live"></video>
-        <div class="vcard-overlay"><span class="vcard-cat">Concessions &amp; marques</span><strong>Lancement &amp; convention</strong><p>Un live qui accompagne votre lancement de modèle ou votre convention.</p><a class="vcard-link" href="#reservation">Réserver cette ambiance →</a></div>
-      </article>
-      <article class="vcard reveal" data-cat="acoustique">
-        <button type="button" class="sound-btn" aria-pressed="false" aria-label="Activer le son de la vidéo Dîner en brasserie"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" fill="currentColor" stroke="none"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.6 5.4a9 9 0 0 1 0 13.2"/></svg></button>
-        <video src="assets/brasserie.mp4" poster="assets/brasserie.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Dîner en brasserie – extrait live"></video>
-        <div class="vcard-overlay"><span class="vcard-cat">Restaurants</span><strong>Dîner en brasserie</strong><p>Saxophone et guitare pour une soirée raffinée autour de la table.</p><a class="vcard-link" href="#reservation">Réserver cette ambiance →</a></div>
-      </article>
-      <article class="vcard reveal" data-cat="scene">
-        <button type="button" class="sound-btn" aria-pressed="false" aria-label="Activer le son de la vidéo Soirée club"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" fill="currentColor" stroke="none"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.6 5.4a9 9 0 0 1 0 13.2"/></svg></button>
-        <video src="assets/club.mp4" poster="assets/club.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Soirée club – extrait live"></video>
-        <div class="vcard-overlay"><span class="vcard-cat">Lounges &amp; clubs</span><strong>Soirée club</strong><p>Une énergie qui fait monter la salle, jusqu’au bout de la nuit.</p><a class="vcard-link" href="#reservation">Réserver cette ambiance →</a></div>
-      </article>
-      <article class="vcard reveal" data-cat="scene">
-        <button type="button" class="sound-btn" aria-pressed="false" aria-label="Activer le son de la vidéo Scène et gala"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" fill="currentColor" stroke="none"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.6 5.4a9 9 0 0 1 0 13.2"/></svg></button>
-        <video src="assets/scene.mp4" poster="assets/scene.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Scène et gala – extrait live"></video>
-        <div class="vcard-overlay"><span class="vcard-cat">Entreprises &amp; galas</span><strong>Scène &amp; gala</strong><p>Formation complète, son et lumière pour les grandes soirées.</p><a class="vcard-link" href="#reservation">Réserver cette ambiance →</a></div>
-      </article>
-      <article class="vcard reveal" data-cat="mariage">
-        <button type="button" class="sound-btn" aria-pressed="false" aria-label="Activer le son de la vidéo Terrasse et réception"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" fill="currentColor" stroke="none"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.6 5.4a9 9 0 0 1 0 13.2"/></svg></button>
-        <video src="assets/terrasse.mp4" poster="assets/terrasse.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Terrasse et réception – extrait live"></video>
-        <div class="vcard-overlay"><span class="vcard-cat">Mariages &amp; hôtels</span><strong>Terrasse &amp; réception</strong><p>Guitare et voix sous les parasols, pour le cocktail et le dîner.</p><a class="vcard-link" href="#reservation">Réserver cette ambiance →</a></div>
-      </article>
-      <article class="vcard reveal" data-cat="acoustique">
-        <button type="button" class="sound-btn" aria-pressed="false" aria-label="Activer le son de la vidéo Guitare et voix"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" fill="currentColor" stroke="none"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.6 5.4a9 9 0 0 1 0 13.2"/></svg></button>
-        <video src="assets/acoustique.mp4" poster="assets/acoustique.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Guitare et voix – extrait live"></video>
-        <div class="vcard-overlay"><span class="vcard-cat">Flamenco &amp; rumba</span><strong>Guitare &amp; voix</strong><p>La guitare au premier plan, pour une ambiance intime.</p><a class="vcard-link" href="#reservation">Réserver cette ambiance →</a></div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ARTIST -->
-<section id="groupe">
-  <div class="wrap artist-grid">
-    <div class="artist-photo reveal">
-      <img src="assets/artiste.jpg" alt="Alae Zahar au micro, en noir et blanc">
-      <div class="artist-card"><span>Chanteur · Guitariste</span><b>Alae Zahar — Rabat</b></div>
-    </div>
-    <div class="reveal" style="display:flex;flex-direction:column;gap:22px">
-      <span class="eyebrow">L’artiste</span>
-      <h2>Music <em>has no borders</em></h2>
-      <p class="lead" style="margin:0">Chanteur, guitariste et live performer basé à Rabat, Alae Zahar passe du flamenco et de la rumba à la musique andalouse, au chaâbi qui fait danser toutes les générations, au raï et aux grands classiques orientaux, en quatre langues. Seul à la guitare ou entouré de ses musiciens, il crée une ambiance chaleureuse qui rassemble tous les publics.</p>
+    <div class="sec-head reveal">
       <div>
-        <strong style="font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)">Déjà sur scène à</strong>
-        <div class="chips" style="margin-top:12px">
-          <span class="chip">Azur Lounge</span><span class="chip">L’Artiste, Casablanca</span><span class="chip">H-Club</span><span class="chip">Pachamama, Rabat</span>
+        <p class="kicker"><b>01</b> &nbsp;Live</p>
+        <h2 style="margin-top:10px">Écoutez <span style="color:var(--faint)">avant de réserver.</span></h2>
+      </div>
+      <p class="intro lead">Touchez une ambiance : la vidéo joue à côté. Activez le son pour entendre la vraie performance, sans montage.</p>
+    </div>
+    <div class="live-grid">
+      <div class="reveal">
+        <div class="tracklist" id="tracklist" role="listbox" aria-label="Ambiances live à écouter"></div>
+        <p class="list-hint">Chaque extrait est une prise live réelle — le même son que vous aurez le jour de votre événement. <a href="https://youtube.com/@zaharalae8627" style="font-weight:600">Toutes les vidéos sur YouTube →</a></p>
+      </div>
+      <div class="player reveal">
+        <figure class="player-frame">
+          <video id="player-video" src="assets/mariage.mp4" poster="assets/mariage-bw.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Extrait live sélectionné"></video>
+        </figure>
+        <div class="player-panel">
+          <strong id="player-title">Mariage</strong>
+          <p id="player-desc">Le groupe complet pour le dîner, l’entrée des mariés et la fête, jusqu’au chaâbi.</p>
+          <div class="sound-row">
+            <button type="button" class="sound-btn" id="sound-btn" aria-pressed="false">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" fill="currentColor" stroke="none"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.6 5.4a9 9 0 0 1 0 13.2"/></svg>
+              <span id="sound-label">Activer le son</span>
+              <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            </button>
+            <a class="arrow-link" href="#reservation">Réserver cette ambiance
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          </div>
         </div>
       </div>
-      <div class="stat-grid">
-        <div class="stat"><b>1 à 6</b><span>musiciens sur scène</span></div>
-        <div class="stat"><b>4</b><span>langues chantées</span></div>
-        <div class="stat"><b>21,5 K</b><span>abonnés Instagram</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="block" id="artiste">
+  <div class="wrap">
+    <p class="kicker reveal"><b>02</b> &nbsp;À propos</p>
+    <div class="about-grid" style="margin-top:26px">
+      <figure class="about-photo reveal">
+        <img src="assets/artiste-bw.jpg" alt="Alae Zahar au micro, portrait noir et blanc">
+        <figcaption class="photo-note"><span><b>Alae Zahar</b> — chanteur · guitariste</span><span>Rabat, Maroc</span></figcaption>
+      </figure>
+      <div class="reveal">
+        <h2>Music <span style="color:var(--faint)">has no borders.</span></h2>
+        <p class="about-words">« Du flamenco au chaâbi, <span class="gold">quatre langues, une seule guitare</span> — et une salle qui se lève. »</p>
+        <p class="lead" style="margin:0 0 26px">Chanteur, guitariste et live performer basé à Rabat, Alae Zahar passe de la rumba à la musique andalouse, au raï et aux grands classiques orientaux. Seul à la guitare pour les moments intimes, ou entouré de ses musiciens pour faire danser toute la salle — il lit le public et construit la soirée autour de lui.</p>
+        <div class="facts">
+          <div class="fact"><span>Formation</span><b>1 à 6 musiciens, selon votre événement</b></div>
+          <div class="fact"><span>Langues chantées</span><b>Arabe · Espagnol · Anglais · Français</b></div>
+          <div class="fact"><span>Matériel</span><b>Son &amp; lumières pro, installation autonome</b></div>
+          <div class="fact"><span>Déjà sur scène à</span><b>Azur Lounge · L’Artiste Casablanca · H-Club · Pachamama Rabat</b></div>
+          <div class="fact"><span>Instagram</span><b><a href="https://www.instagram.com/zahar_alae/" style="color:var(--gold);text-decoration:none">@zahar_alae — 21,5 K</a></b></div>
+        </div>
+        <div class="chips">
+          <span class="chip">Mariages</span><span class="chip">Entreprises</span><span class="chip">Hôtels &amp; lounges</span><span class="chip">Restaurants &amp; bars</span><span class="chip">Conventions</span>
+        </div>
       </div>
-      <p style="margin:0;color:var(--muted);font-size:16px;line-height:1.6">Matériel son et lumière professionnel, installation et balances autonomes — vous n’avez qu’à profiter de la soirée.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WEEKLY GIGS -->
+<section class="block" id="agenda">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="kicker"><b>03</b> &nbsp;En live cette semaine</p>
+        <h2 style="margin-top:10px">Où écouter Alae <span style="color:var(--faint)">cette semaine.</span></h2>
+      </div>
+      <p class="intro lead">Ces soirs-là, réservez votre table directement auprès de l’établissement — et venez dire bonjour.</p>
+    </div>
+    <div class="gigs reveal" id="gigs"></div>
+    <div class="reassure reveal">
+      <p><b>Et pour un événement privé ?</b> Ces dates publiques ne bloquent rien : Alae reste disponible pour votre mariage, votre soirée d’entreprise ou votre événement — vérifiez votre date ci-dessous, la plupart des soirs sont libres.</p>
+      <a class="btn btn-dark" href="#dates">Vérifier votre date →</a>
     </div>
   </div>
 </section>
 
 <!-- FORMULES -->
-<section id="formules">
+<section class="block" id="formules">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow">Formules</span>
-      <h2>Choisissez votre <em>format</em></h2>
-      <p class="lead">Chaque devis est personnalisé selon la date, le lieu, la durée et le matériel nécessaire.</p>
+      <div>
+        <p class="kicker"><b>04</b> &nbsp;Formules</p>
+        <h2 style="margin-top:10px">Choisissez <span style="color:var(--faint)">votre format.</span></h2>
+      </div>
+      <p class="intro lead">Chaque devis est personnalisé selon la date, le lieu, la durée et le matériel nécessaire.</p>
     </div>
-    <div class="price-grid">
+    <div class="plans">
       <div class="plan reveal">
+        <span class="kicker">Cocktails · dîners · lounges</span>
         <h3>Acoustique</h3>
-        <p>Idéale pour cocktails, dîners, restaurants et lounges d’hôtel.</p>
         <div class="price"><small>À partir de</small>1 200 €</div>
+        <p>La guitare et la voix au premier plan, pour les moments qui se partagent autour d’une table.</p>
         <ul>
-          <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>1 musicien (guitare &amp; voix)</li>
-          <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Sonorisation discrète</li>
-          <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Prestation sur mesure selon votre événement</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>1 musicien (guitare &amp; voix)</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Sonorisation discrète</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Prestation sur mesure selon votre événement</li>
         </ul>
-        <a class="btn btn-ghost" href="#reservation">Demander un devis</a>
+        <a class="btn btn-line" href="#reservation">Demander un devis</a>
       </div>
       <div class="plan featured reveal">
         <span class="tag">La plus demandée</span>
         <h3>Groupe complet</h3>
-        <p>Pour les mariages, soirées privées et événements d’entreprise.</p>
         <div class="price"><small>À partir de</small>2 500 €</div>
+        <p>Pour les mariages, soirées privées et événements d’entreprise — la formule qui fait lever la salle.</p>
         <ul>
-          <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>4 à 6 musiciens (chanteurs, guitare, percussions, basse, clavier)</li>
-          <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Son et lumières inclus</li>
-          <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Playlist personnalisée</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>4 à 6 musiciens (chanteurs, guitare, percussions, basse, clavier)</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Son et lumières inclus</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Playlist personnalisée</li>
         </ul>
         <a class="btn btn-gold" href="#reservation">Réserver cette formule</a>
       </div>
       <div class="plan reveal">
+        <span class="kicker">Galas · conventions · grandes réceptions</span>
         <h3>Grand orchestre</h3>
-        <p>Pour les galas, conventions et grandes réceptions.</p>
         <div class="price"><small>Tarif</small>Sur devis</div>
+        <p>Le grand format pour les soirées qui marquent — scène, cuivres et coordination complète.</p>
         <ul>
-          <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Formation élargie, cuivres</li>
-          <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Scène, son et lumières grand format</li>
-          <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Coordination avec l’organisateur</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Formation élargie, cuivres</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Scène, son et lumières grand format</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Coordination avec l’organisateur</li>
         </ul>
-        <a class="btn btn-ghost" href="#reservation">Demander un devis</a>
+        <a class="btn btn-line" href="#reservation">Demander un devis</a>
       </div>
     </div>
-    <p class="note">Déplacement partout au Maroc et à l’international — frais de transport et d’hébergement selon distance.</p>
+    <p class="plans-note">Déplacement partout au Maroc et à l’international — frais de transport et d’hébergement selon distance.</p>
   </div>
 </section>
 
-<!-- EVENTS -->
-<section id="evenements">
+<!-- EVENTS INDEX -->
+<section class="block" id="evenements">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow">Pour quels événements ?</span>
-      <h2>Une formule pour <em>chaque scène</em></h2>
-      <p class="lead">Du dîner feutré à la piste de danse pleine, la formation, le volume et la playlist s’adaptent à votre soirée.</p>
+      <div>
+        <p class="kicker"><b>05</b> &nbsp;Événements</p>
+        <h2 style="margin-top:10px">Une formule pour <span style="color:var(--faint)">chaque scène.</span></h2>
+      </div>
+      <p class="intro lead">Du dîner feutré à la piste pleine, la formation, le volume et la playlist suivent votre soirée.</p>
     </div>
     <div class="ev-list reveal">
-      <a class="ev-row" href="#reservation"><span class="ev-num">01</span><span><h3>Mariages &amp; fêtes privées</h3><p>Cérémonie, cocktail, première danse et soirée dansante — une ambiance qui suit chaque moment de la journée.</p></span><span class="ev-arrow"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span></a>
-      <a class="ev-row" href="#reservation"><span class="ev-num">02</span><span><h3>Événements d’entreprise</h3><p>Soirées de fin d’année, séminaires, galas et team building, avec une prestation fiable et ponctuelle.</p></span><span class="ev-arrow"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span></a>
-      <a class="ev-row" href="#reservation"><span class="ev-num">03</span><span><h3>Restaurants &amp; bars</h3><p>Soirées live ponctuelles ou résidence régulière, en formation acoustique adaptée à la salle.</p></span><span class="ev-arrow"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span></a>
-      <a class="ev-row" href="#reservation"><span class="ev-num">04</span><span><h3>Hôtels &amp; lounges</h3><p>Animation de lounge, dîners spectacles, soirées à thème et événements pour la clientèle de l’hôtel.</p></span><span class="ev-arrow"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span></a>
-      <a class="ev-row" href="#reservation"><span class="ev-num">05</span><span><h3>Conventions &amp; concessionnaires</h3><p>Lancements de modèles, portes ouvertes, salons et conventions : de la musique qui attire et retient les visiteurs.</p></span><span class="ev-arrow"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span></a>
-      <a class="ev-row" href="#reservation"><span class="ev-num">06</span><span><h3>Votre projet sur mesure</h3><p>Un autre type d’événement ? Décrivez-le dans la demande de réservation et nous construisons la formule.</p></span><span class="ev-arrow"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span></a>
+      <a class="ev-row2" href="#reservation"><span class="no">01</span><span><h3>Mariages &amp; fêtes privées</h3><p>Cérémonie, cocktail, première danse et soirée dansante, du début à la fin de la journée.</p></span><span class="go">Réserver →</span></a>
+      <a class="ev-row2" href="#reservation"><span class="no">02</span><span><h3>Événements d’entreprise</h3><p>Soirées de fin d’année, séminaires, galas et team building, avec une prestation fiable et ponctuelle.</p></span><span class="go">Réserver →</span></a>
+      <a class="ev-row2" href="#reservation"><span class="no">03</span><span><h3>Restaurants &amp; bars</h3><p>Soirées live ponctuelles ou résidence régulière, en formation acoustique adaptée à la salle.</p></span><span class="go">Réserver →</span></a>
+      <a class="ev-row2" href="#reservation"><span class="no">04</span><span><h3>Hôtels &amp; lounges</h3><p>Animation de lounge, dîners spectacles et soirées à thème pour votre clientèle.</p></span><span class="go">Réserver →</span></a>
+      <a class="ev-row2" href="#reservation"><span class="no">05</span><span><h3>Conventions &amp; concessionnaires</h3><p>Lancements de modèles, portes ouvertes et salons : une musique qui attire et retient les visiteurs.</p></span><span class="go">Réserver →</span></a>
+      <a class="ev-row2" href="#reservation"><span class="no">06</span><span><h3>Votre projet sur mesure</h3><p>Un autre type d’événement ? Décrivez-le dans la demande — nous construisons la formule.</p></span><span class="go">Décrire →</span></a>
     </div>
   </div>
 </section>
 
-<!-- AGENDA -->
-<section id="agenda">
+<!-- DATES + RESERVATION -->
+<section class="block" id="dates">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow">Agenda</span>
-      <h2>Où l’écouter, <em>quand le réserver</em></h2>
-      <p class="lead">Retrouvez Alae en live cette semaine, et vérifiez les dates encore libres pour votre événement.</p>
-    </div>
-    <div class="agenda-grid">
-      <div class="panel reveal">
-        <div class="panel-head"><h3>Programme de la semaine</h3><span class="live-badge"><i></i>En live</span></div>
-        <div class="gig"><div class="gig-day" aria-label="Mercredi">Mer</div><div><strong>L’Artiste</strong><span>Mercredi · Casablanca</span></div></div>
-        <div class="gig"><div class="gig-day" aria-label="Jeudi">Jeu</div><div><strong>H-Club</strong><span>Jeudi · Rabat</span></div></div>
-        <div class="gig"><div class="gig-day" aria-label="Vendredi">Ven</div><div><strong>L’Artiste</strong><span>Vendredi · Casablanca</span></div></div>
-        <div class="gig"><div class="gig-day" aria-label="Samedi">Sam</div><div><strong>Pachamama</strong><span>Samedi · Hôtel Marriott, Rabat</span></div></div>
-        <div class="gig" style="margin-bottom:0"><div class="gig-day" aria-label="Dimanche">Dim</div><div><strong>Club Wifak</strong><span>Dimanche · Rabat</span></div></div>
-        <p class="fine">Réservation de table auprès de chaque établissement. Ces soirées n’empêchent pas de réserver Alae pour votre mariage ou événement privé.</p>
+      <div>
+        <p class="kicker"><b>06</b> &nbsp;Dates &amp; réservation</p>
+        <h2 style="margin-top:10px">Bloquez <span style="color:var(--faint)">votre date.</span></h2>
       </div>
-
-      <div class="panel reveal">
-        <div class="panel-head"><h3>Vérifier une date</h3><span class="live-badge" style="background:transparent;border:1px solid var(--line2);color:var(--muted)">Réservation privée</span></div>
+      <p class="intro lead">Choisissez un jour libre, puis envoyez la demande — elle s’ouvre dans WhatsApp, prête à partir.</p>
+    </div>
+    <div class="cal-grid2 reveal">
+      <div class="cal-box">
         <div class="cal-nav">
-          <button type="button" class="cal-arrow" id="cal-prev" disabled aria-label="Mois précédent"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg></button>
+          <button type="button" class="cal-arrow" id="cal-prev" disabled aria-label="Mois précédent"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg></button>
           <h3 id="cal-month"></h3>
-          <button type="button" class="cal-arrow" id="cal-next" aria-label="Mois suivant"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></button>
+          <button type="button" class="cal-arrow" id="cal-next" aria-label="Mois suivant"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></button>
         </div>
         <div class="cal-dow"><span>Lun</span><span>Mar</span><span>Mer</span><span>Jeu</span><span>Ven</span><span>Sam</span><span>Dim</span></div>
-        <div class="cal-grid" id="cal-grid"></div>
+        <div class="cal-days" id="cal-grid"></div>
         <div class="cal-legend">
-          <span><i style="border:1px solid var(--line2)"></i>Disponible</span>
-          <span><i style="background:#5c1222;border:1px solid #8a2438"></i>Indisponible</span>
-          <span><i style="background:var(--gold)"></i>Votre date</span>
+          <span><i style="border:1px solid var(--line2);background:transparent"></i>Disponible</span>
+          <span><i style="background:#f3ddd4;border:1px solid #e0b3a2"></i>Déjà réservé</span>
+          <span><i style="background:var(--ink)"></i>Votre date</span>
         </div>
         <div class="cal-chosen" id="cal-chosen" hidden>
           <span id="cal-chosen-label"></span>
-          <a class="btn btn-gold btn-sm" href="#reservation">Réserver cette date</a>
+          <a class="btn btn-dark btn-sm" href="#reservation">Continuer →</a>
         </div>
+        <p style="color:var(--muted);font-size:13.5px;line-height:1.6;margin:18px 0 0">Les soirs de concerts publics (voir plus haut) restent réservables en privé — seul un événement privé confirmé bloque la date.</p>
       </div>
-    </div>
-  </div>
-</section>
 
-<!-- RESERVATION -->
-<section id="reservation">
-  <div class="wrap resa-grid">
-    <div class="reveal">
-      <span class="eyebrow">Réservation</span>
-      <h2 style="margin-top:16px">Bloquez <em>votre date</em></h2>
-      <p class="lead" style="margin-top:16px">Remplissez le formulaire : nous vérifions la disponibilité et vous envoyons un devis personnalisé.</p>
-      <ol class="steps">
-        <li><span class="step-n">1</span><div><strong>Envoyez votre demande</strong><span>Date, lieu, type d’événement et formule souhaitée.</span></div></li>
-        <li><span class="step-n">2</span><div><strong>Recevez votre devis</strong><span>Disponibilité confirmée et proposition détaillée.</span></div></li>
-        <li><span class="step-n">3</span><div><strong>Bloquez la date</strong><span>Accord écrit et acompte de 30 % pour réserver.</span></div></li>
-      </ol>
-      <div class="contact-box">
-        <strong style="margin-bottom:6px">Vous préférez appeler ?</strong>
-        <a href="tel:+212625806881"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>06 25 80 68 81</a>
-        <a href="https://wa.me/212625806881"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg>WhatsApp : 06 25 80 68 81</a>
+      <div>
+        <div class="steps" style="border-top-color:var(--line2)">
+          <div class="step"><span class="n">1</span><div><strong>Envoyez votre demande</strong><span>Date, lieu, type d’événement et formule souhaitée.</span></div></div>
+          <div class="step"><span class="n">2</span><div><strong>Recevez votre devis</strong><span>Disponibilité confirmée et proposition détaillée.</span></div></div>
+          <div class="step"><span class="n">3</span><div><strong>Bloquez la date</strong><span>Accord écrit et acompte de 30 % pour réserver.</span></div></div>
+        </div>
+        <nav class="contact-lines" aria-label="Contacter Alae">
+          <a href="tel:+212625806881"><span style="color:var(--ink);font-weight:600">Appeler</span><span>06 25 80 68 81 →</span></a>
+          <a href="https://wa.me/212625806881"><span style="color:var(--ink);font-weight:600">WhatsApp</span><span>06 25 80 68 81 →</span></a>
+          <a href="https://www.instagram.com/zahar_alae/"><span style="color:var(--ink);font-weight:600">Instagram</span><span>@zahar_alae →</span></a>
+        </nav>
       </div>
     </div>
 
-    <div class="reveal">
+    <div id="reservation" class="reveal" style="margin-top:52px;scroll-margin-top:88px">
       <form id="resa-form" novalidate>
         <h3>Demande de réservation</h3>
         <fieldset>
@@ -551,46 +557,66 @@ details.conditions[open] summary span{transform:rotate(45deg)}
         <label class="field full">Email<input type="email" name="email" autocomplete="email"></label>
         <label class="field full">Votre message<textarea name="message" rows="4" placeholder="Horaires, ambiance souhaitée, chansons incontournables…"></textarea></label>
         <button type="submit" class="btn btn-wa">Envoyer ma demande sur WhatsApp</button>
-        <p class="form-note">Sans engagement. Votre demande s’ouvre dans WhatsApp, prête à être envoyée à Alae. <a href="#conditions">Conditions d’annulation</a></p>
+        <p class="form-note">Sans engagement. <a href="#conditions">Conditions d’annulation</a></p>
       </form>
-      <div id="resa-sent" hidden style="background:var(--card);border:1px solid var(--line);border-radius:28px;padding:10px 30px">
+      <div id="resa-sent" hidden>
         <div class="sent">
-          <div class="sent-icon"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
-          <h3 style="font-size:32px">Merci, votre demande est prête !</h3>
+          <div class="sent-icon"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <h3>Merci, votre demande est prête !</h3>
           <p><span id="resa-summary"></span>. Nous vérifions la disponibilité et revenons vers vous avec un devis personnalisé.</p>
-          <button type="button" class="btn btn-ghost" id="resa-reset">Faire une autre demande</button>
+          <button type="button" class="btn btn-line" id="resa-reset">Faire une autre demande</button>
         </div>
       </div>
     </div>
   </div>
 </section>
 
+<!-- INSTAGRAM -->
+<section class="block" id="instagram" style="border-bottom:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="kicker"><b>07</b> &nbsp;Instagram</p>
+        <h2 style="margin-top:10px">Suivez <span style="color:var(--faint)">@zahar_alae.</span></h2>
+      </div>
+      <p class="intro lead">Des extraits de chaque soirée, les coulisses et les prochaines dates — 21,5 K abonnés nous suivent déjà.</p>
+    </div>
+    <div class="insta-grid reveal">
+      <a class="insta-card" href="https://www.instagram.com/zahar_alae/"><img src="assets/club.jpg" alt="Alae en club" loading="lazy"><figcaption>En club — voir sur Instagram</figcaption></a>
+      <a class="insta-card" href="https://www.instagram.com/zahar_alae/"><img src="assets/terrasse.jpg" alt="Alae en terrasse" loading="lazy"><figcaption>En terrasse — voir sur Instagram</figcaption></a>
+      <a class="insta-card" href="https://www.instagram.com/zahar_alae/"><img src="assets/scene.jpg" alt="Alae sur scène" loading="lazy"><figcaption>Sur scène — voir sur Instagram</figcaption></a>
+      <a class="insta-card" href="https://www.instagram.com/zahar_alae/"><img src="assets/acoustique.jpg" alt="Alae en acoustique" loading="lazy"><figcaption>Acoustique — voir sur Instagram</figcaption></a>
+    </div>
+    <p style="margin-top:22px"><a class="arrow-link" href="https://www.instagram.com/zahar_alae/">Suivre @zahar_alae
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></p>
+  </div>
+</section>
+
 <footer>
   <div class="wrap">
-    <div class="foot-grid">
+    <div class="foot-in">
       <div class="foot-brand">
-        <a class="logo" href="#top" aria-label="Alae Zahar, retour en haut" style="align-items:flex-start">
-          <svg width="88" height="45" viewBox="0 0 120 60" fill="none" stroke="#E9C46A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M38 36 C40 22, 42 12, 48 9 C52 7, 55 11, 57 15 C59 11, 62 7, 66 9 C72 12, 74 22, 76 36"/><path d="M6 36 Q57 29 108 36 Q106 45 86 46 L28 46 Q8 45 6 36 Z"/></svg>
-          <span class="logo-name" style="font-size:21px">ALAE ZAHAR</span>
+        <a class="brand" href="#top" aria-label="Alae Zahar, retour en haut">
+          <svg width="68" height="34" viewBox="0 0 120 60" fill="none" stroke="#E9C46A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M38 36 C40 22, 42 12, 48 9 C52 7, 55 11, 57 15 C59 11, 62 7, 66 9 C72 12, 74 22, 76 36"/><path d="M6 36 Q57 29 108 36 Q106 45 86 46 L28 46 Q8 45 6 36 Z"/></svg>
+          <span class="logo-name" style="font-size:19px">ALAE ZAHAR</span>
           <span class="logo-sub">Live Music</span>
         </a>
-        <p>Chanteur, guitariste et live performer pour mariages, entreprises, hôtels, lounges et conventions. Basé à Rabat, disponible partout au Maroc et à l’international. WhatsApp : 06 25 80 68 81.</p>
+        <p>Chanteur, guitariste et live performer — mariages, entreprises, hôtels, lounges et conventions. Basé à Rabat, disponible partout au Maroc et à l’international.</p>
         <div class="socials">
-          <a href="https://www.instagram.com/zahar_alae/" aria-label="Instagram"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.7" fill="currentColor"/></svg></a>
-          <a href="https://youtube.com/@zaharalae8627" aria-label="YouTube"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="4"/><polygon points="10 9 15 12 10 15 10 9" fill="currentColor"/></svg></a>
-          <a href="https://wa.me/212625806881" aria-label="WhatsApp"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg></a>
-          <a href="tel:+212625806881" aria-label="Appeler"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a>
+          <a href="https://www.instagram.com/zahar_alae/" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.7" fill="currentColor"/></svg></a>
+          <a href="https://youtube.com/@zaharalae8627" aria-label="YouTube"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="4"/><polygon points="10 9 15 12 10 15 10 9" fill="currentColor"/></svg></a>
+          <a href="https://wa.me/212625806881" aria-label="WhatsApp"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg></a>
+          <a href="tel:+212625806881" aria-label="Appeler"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a>
         </div>
       </div>
-      <nav class="foot-nav" aria-label="Pied de page">
+      <nav class="foot-nav" aria-label="Navigation du site">
         <strong>Navigation</strong>
-        <a href="#videos">Live</a>
-        <a href="#groupe">L’artiste</a>
-        <a href="#formules">Formules</a>
-        <a href="#evenements">Événements</a>
-        <a href="#agenda">Agenda</a>
-        <a href="#reservation">Réservation</a>
-        <a href="#conditions">Conditions d’annulation</a>
+        <a href="#live"><b>01</b>Live</a>
+        <a href="#artiste"><b>02</b>À propos</a>
+        <a href="#agenda"><b>03</b>En live cette semaine</a>
+        <a href="#formules"><b>04</b>Formules</a>
+        <a href="#evenements"><b>05</b>Événements</a>
+        <a href="#reservation"><b>06</b>Réservation</a>
       </nav>
       <nav class="foot-nav" aria-label="Contact">
         <strong>Contact</strong>
@@ -598,9 +624,9 @@ details.conditions[open] summary span{transform:rotate(45deg)}
         <a href="https://wa.me/212625806881">WhatsApp</a>
         <a href="https://www.instagram.com/zahar_alae/">Instagram</a>
         <a href="https://youtube.com/@zaharalae8627">YouTube</a>
+        <a href="#conditions">Conditions d’annulation</a>
       </nav>
     </div>
-
     <details class="conditions" id="conditions">
       <summary>Conditions de réservation, d’annulation et de remboursement <span aria-hidden="true">+</span></summary>
       <ul class="cond-grid">
@@ -608,15 +634,14 @@ details.conditions[open] summary span{transform:rotate(45deg)}
         <li><strong>Annulation plus de 60 jours avant</strong>La moitié de l’acompte est remboursée, ou l’acompte entier est conservé pour une nouvelle date.</li>
         <li><strong>Annulation entre 30 et 60 jours avant</strong>L’acompte n’est pas remboursé, mais il reste valable pour un report à une nouvelle date dans les 12 mois.</li>
         <li><strong>Annulation moins de 30 jours avant</strong>L’acompte reste acquis, car la date a été refusée à d’autres clients.</li>
-        <li><strong>Report de date</strong>Un report gratuit est possible une fois, dans les 12 mois, selon les disponibilités.</li>
-        <li><strong>Si l’artiste ne peut pas assurer la date</strong>En cas de maladie ou d’empêchement grave, Alae Zahar propose une nouvelle date ou rembourse l’intégralité des sommes versées.</li>
-        <li><strong>Force majeure</strong>En cas d’événement indépendant de la volonté des deux parties (décision des autorités, catastrophe, etc.), la prestation est reportée sans frais.</li>
+        <li><strong>Report de date</strong>Un report gratuit est possible une fois, dans les 12 mois, selon la disponibilité.</li>
+        <li><strong>Si l’artiste ne peut pas assurer la date</strong>En cas de maladie ou d’empêchement grave, Alae propose une nouvelle date ou rembourse l’intégralité des sommes versées.</li>
+        <li><strong>Force majeure</strong>En cas d’événement indépendant de la volonté des deux parties, la prestation est reportée sans frais.</li>
       </ul>
     </details>
-
     <div class="foot-bottom">
-      <span>© 2026 ALAE ZAHAR. Tous droits réservés.</span>
-      <a href="#conditions">Conditions d’annulation</a>
+      <span>© 2026 ALAE ZAHAR — Tous droits réservés.</span>
+      <span>Rabat · Maroc &amp; international</span>
     </div>
   </div>
 </footer>
@@ -628,7 +653,7 @@ details.conditions[open] summary span{transform:rotate(45deg)}
   function pad(n){return String(n).padStart(2,'0');}
   function cap(t){return t.charAt(0).toUpperCase()+t.slice(1);}
 
-  /* marquee (duplicated for seamless loop) */
+  /* marquee */
   var genres=['Flamenco','Andalou','Chaâbi','Raï','Rumba','Oriental'];
   var track=document.getElementById('marquee-track');
   if(track){
@@ -636,46 +661,83 @@ details.conditions[open] summary span{transform:rotate(45deg)}
     track.innerHTML=seq+seq+seq+seq;
   }
 
-  /* reveal on scroll */
-  var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12}):null;
+  /* reveal */
+  var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.1}):null;
   document.querySelectorAll('.reveal').forEach(function(el){if(io)io.observe(el);else el.classList.add('in');});
 
-  /* play only the video-card currently on screen */
-  var vids=document.querySelectorAll('.vcard video');
-  if('IntersectionObserver' in window){
-    var vio=new IntersectionObserver(function(es){es.forEach(function(e){
-      var v=e.target;
-      if(e.isIntersecting){v.play().catch(function(){});}
-      else{v.pause();}
-    });},{threshold:.35});
-    vids.forEach(function(v){vio.observe(v);});
+  /* ---- weekly gigs (edit these) ---- */
+  var GIGS=[
+    {day:3,venue:'L’Artiste',city:'Casablanca'},
+    {day:4,venue:'H-Club',city:'Rabat'},
+    {day:5,venue:'L’Artiste',city:'Casablanca'},
+    {day:6,venue:'Pachamama',city:'Hôtel Marriott, Rabat'},
+    {day:0,venue:'Club Wifak',city:'Rabat'}
+  ];
+  var DAYNAMES=['Dimanche','Lundi','Mardi','Mercredi','Jeudi','Vendredi','Samedi'];
+  function fmtDate(d){return d.getDate()+' '+d.toLocaleDateString('fr-FR',{month:'short'}).replace('.','');}
+  function nextOn(day){
+    var t=new Date(); t.setHours(0,0,0,0);
+    var diff=(day-t.getDay()+7)%7;
+    var d=new Date(t); d.setDate(t.getDate()+diff);
+    return d;
+  }
+  var gigsEl=document.getElementById('gigs');
+  if(gigsEl){
+    var rows=GIGS.map(function(g){
+      var d=nextOn(g.day);
+      return '<a class="gig-row" href="#dates"><span class="gig-date">'+pad(d.getDate())+' '+d.toLocaleDateString('fr-FR',{month:'short'}).replace('.','')+'</span><span class="gig-venue">'+g.venue+'</span><span class="gig-city">'+DAYNAMES[g.day]+' · '+g.city+'</span><span class="gig-link">Réserver en privé →</span></a>';
+    }).join('');
+    gigsEl.innerHTML=rows;
+    /* hero next-gig pill = nearest upcoming */
+    var soonest=GIGS.map(function(g){return {g:g,d:nextOn(g.day)};}).sort(function(a,b){return a.d-b.d;})[0];
+    document.getElementById('next-gig-venue').textContent=soonest.g.venue+' — '+soonest.g.city;
+    document.getElementById('next-gig-when').textContent=DAYNAMES[soonest.g.day]+' '+fmtDate(soonest.d)+' · entrée libre, réservation auprès du lieu. Voir toutes les dates ↓';
   }
 
-  /* video filters + sound toggle */
-  var fbtns=document.querySelectorAll('.fbtn'), cards=document.querySelectorAll('.vcard');
-  fbtns.forEach(function(b){b.addEventListener('click',function(){
-    fbtns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
-    var f=b.getAttribute('data-filter');
-    cards.forEach(function(c){
-      var show=f==='tous'||c.getAttribute('data-cat')===f;
-      c.hidden=!show;
-      var v=c.querySelector('video');
-      if(!show&&v){v.muted=true;var sb=c.querySelector('.sound-btn');if(sb)sb.setAttribute('aria-pressed','false');}
+  /* ---- live tracklist ---- */
+  var TRACKS=[
+    {t:'Mariage',s:'Mariages & réceptions',d:'Le groupe complet pour le dîner, l’entrée des mariés et la fête, jusqu’au chaâbi.',src:'assets/mariage.mp4',poster:'assets/mariage-bw.jpg',meta:'Groupe complet'},
+    {t:'Soirée dansante',s:'Fêtes & anniversaires',d:'Quand la salle se lève et que les invités dansent jusqu’au matin.',src:'assets/dansante.mp4',poster:'assets/dansante.jpg',meta:'Ambiance montée'},
+    {t:'Terrasse & réception',s:'Mariages & hôtels',d:'Guitare et voix sous les parasols, pour le cocktail et le dîner.',src:'assets/terrasse.mp4',poster:'assets/terrasse.jpg',meta:'Acoustique'},
+    {t:'Dîner en brasserie',s:'Restaurants',d:'Saxophone et guitare pour une soirée raffinée autour de la table.',src:'assets/brasserie.mp4',poster:'assets/brasserie.jpg',meta:'Dîner live'},
+    {t:'Soirée club',s:'Lounges & clubs',d:'Une énergie qui fait monter la salle, jusqu’au bout de la nuit.',src:'assets/club.mp4',poster:'assets/club.jpg',meta:'Énergie club'},
+    {t:'Scène & gala',s:'Entreprises & galas',d:'Formation complète, son et lumière pour les grandes soirées.',src:'assets/scene.mp4',poster:'assets/scene.jpg',meta:'Grand format'},
+    {t:'Lancement & convention',s:'Concessions & marques',d:'Un live qui accompagne votre lancement de modèle ou votre convention.',src:'assets/convention.mp4',poster:'assets/convention.jpg',meta:'Événement marque'},
+    {t:'Guitare & voix',s:'Flamenco & rumba',d:'La guitare au premier plan, pour une ambiance intime et feutrée.',src:'assets/acoustique.mp4',poster:'assets/acoustique.jpg',meta:'Flamenco'}
+  ];
+  var listEl=document.getElementById('tracklist');
+  var vid=document.getElementById('player-video');
+  var pTitle=document.getElementById('player-title'), pDesc=document.getElementById('player-desc');
+  var soundBtn=document.getElementById('sound-btn'), soundLabel=document.getElementById('sound-label');
+  function setSound(on){
+    vid.muted=!on;
+    soundBtn.setAttribute('aria-pressed',on?'true':'false');
+    soundLabel.textContent=on?'Son activé':'Activer le son';
+    soundBtn.classList.toggle('sound-on',on);
+    if(on) vid.play().catch(function(){});
+  }
+  function selectTrack(i,btn){
+    var tr=TRACKS[i];
+    vid.src=tr.src; vid.poster=tr.poster; vid.load();
+    vid.play().catch(function(){});
+    pTitle.textContent=tr.t; pDesc.textContent=tr.d;
+    document.querySelectorAll('.track').forEach(function(x){x.classList.toggle('active',x===btn);x.setAttribute('aria-selected',x===btn?'true':'false');});
+    /* keep the visitors chosen sound preference */
+    setSound(soundBtn.getAttribute('aria-pressed')==='true');
+  }
+  if(listEl){
+    TRACKS.forEach(function(tr,i){
+      var b=document.createElement('button');
+      b.type='button'; b.className='track'+(i===0?' active':'');
+      b.setAttribute('role','option'); b.setAttribute('aria-selected',i===0?'true':'false');
+      b.innerHTML='<span class="no">'+pad(i+1)+'</span><span><span class="t-title">'+tr.t+'</span><span class="t-sub">'+tr.s+'</span></span><span class="t-meta">'+tr.meta+'</span><span class="play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>';
+      b.addEventListener('click',function(){selectTrack(i,b);});
+      listEl.appendChild(b);
     });
-  });});
-  document.querySelectorAll('.sound-btn').forEach(function(btn){
-    btn.addEventListener('click',function(e){
-      e.preventDefault();e.stopPropagation();
-      var card=btn.closest('.vcard'), vid=card.querySelector('video');
-      var on=btn.getAttribute('aria-pressed')==='true';
-      document.querySelectorAll('.vcard video').forEach(function(v){v.muted=true;});
-      document.querySelectorAll('.sound-btn').forEach(function(x){x.setAttribute('aria-pressed','false');});
-      if(!on){vid.muted=false;vid.play().catch(function(){});btn.setAttribute('aria-pressed','true');}
-      else{vid.muted=true;}
-    });
-  });
+  }
+  if(soundBtn) soundBtn.addEventListener('click',function(){setSound(soundBtn.getAttribute('aria-pressed')!=='true');});
 
-  /* calendar */
+  /* ---- calendar ---- */
   var off=0, chosenDate='', chosenEv='Mariage';
   var grid=document.getElementById('cal-grid'), monthEl=document.getElementById('cal-month');
   var prev=document.getElementById('cal-prev'), next=document.getElementById('cal-next');
@@ -708,11 +770,11 @@ details.conditions[open] summary span{transform:rotate(45deg)}
   pills.forEach(function(p){p.addEventListener('click',function(){chosenEv=p.getAttribute('data-ev');pills.forEach(function(x){x.setAttribute('aria-pressed',x===p?'true':'false');});});});
   render();
 
-  /* form -> WhatsApp */
+  /* ---- form -> WhatsApp ---- */
   var form=document.getElementById('resa-form'), sent=document.getElementById('resa-sent');
   form.addEventListener('submit',function(e){
     e.preventDefault(); var f=new FormData(form);
-    if(!String(f.get('nom')||'').trim()){var n=form.querySelector('[name=nom]');n.focus();n.style.borderColor='#e05c7a';return;}
+    if(!String(f.get('nom')||'').trim()){var n=form.querySelector('[name=nom]');n.focus();n.style.borderColor='#b23a2a';return;}
     var lines=['Bonjour Alae, je souhaite réserver une prestation.','','Événement : '+chosenEv];
     if(f.get('date')) lines.push('Date : '+longLabel(f.get('date')));
     [['lieu','Lieu'],['invites','Invités'],['formule','Formule'],['nom','Nom'],['tel','Téléphone'],['email','Email'],['message','Message']].forEach(function(k){var v=String(f.get(k[0])||'').trim(); if(v) lines.push(k[1]+' : '+v);});
