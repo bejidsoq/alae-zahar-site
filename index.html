@@ -146,8 +146,8 @@ section.block{padding:72px 0;border-bottom:1px solid var(--line)}
 .fact{display:flex;justify-content:space-between;gap:14px;padding:15px 2px;border-bottom:1px solid var(--line);font-size:14.5px}
 .fact span{color:var(--muted);white-space:nowrap;flex-shrink:0}
 .fact b{font-weight:600;text-align:right;white-space:nowrap}
-.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:20px}
-.chip{padding:8px 13px;border-radius:999px;border:1px solid var(--line2);font-size:13.5px;font-weight:500;color:var(--ink2);background:var(--card);white-space:nowrap}
+.chips{display:flex;flex-wrap:nowrap;gap:7px;margin-top:20px}
+.chip{padding:8px 12px;border-radius:999px;border:1px solid var(--line2);font-size:13px;font-weight:500;color:var(--ink2);background:var(--card);white-space:nowrap;flex-shrink:0}
 
 /* ---------- weekly gigs ---------- */
 #agenda{background:var(--paper2)}
@@ -523,7 +523,6 @@ details.conditions[open] summary span{transform:rotate(45deg)}
         <div class="cal-days" id="cal-grid"></div>
         <div class="cal-legend">
           <span><i style="border:1px solid var(--line2);background:transparent"></i>Disponible</span>
-          <span><i style="background:#f3ddd4;border:1px solid #e0b3a2"></i>Déjà réservé</span>
           <span><i style="background:var(--ink)"></i>Votre date</span>
         </div>
         <div class="cal-chosen" id="cal-chosen" hidden>
@@ -674,7 +673,7 @@ details.conditions[open] summary span{transform:rotate(45deg)}
 <script>
 (function(){
   var WA='212625806881';
-  var INDISPONIBLES=['2026-12-18','2026-12-19','2026-12-24','2026-12-25','2026-12-31','2027-01-01','2027-01-12','2027-01-13','2027-01-19','2027-01-20'];
+  var INDISPONIBLES=[];
   function pad(n){return String(n).padStart(2,'0');}
   function cap(t){return t.charAt(0).toUpperCase()+t.slice(1);}
 
