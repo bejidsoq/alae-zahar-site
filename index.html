@@ -264,7 +264,7 @@ figure{margin:0}
 @media(max-width:600px){.ev-row2{grid-template-columns:40px 1fr}.ev-row2 .go{display:none}}
 
 /* ---------- footer ---------- */
-footer{background:var(--ink);color:#cfc9b8;padding:64px 0 32px}
+footer{background:#000;color:#cfc9b8;padding:64px 0 32px}
 .foot-in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:36px 56px}
 .foot-brand{max-width:360px}
 .foot-brand p{font-size:15px;line-height:1.65;color:#a8a28f}
@@ -523,6 +523,7 @@ details.conditions[open] summary span{transform:rotate(45deg)}
         <div class="cal-days" id="cal-grid"></div>
         <div class="cal-legend">
           <span><i style="border:1px solid var(--line2);background:transparent"></i>Disponible</span>
+          <span><i style="background:#f3ddd4;border:1px solid #e0b3a2"></i>Ramadan (bloqué)</span>
           <span><i style="background:var(--ink)"></i>Votre date</span>
         </div>
         <div class="cal-chosen" id="cal-chosen" hidden>
@@ -673,7 +674,7 @@ details.conditions[open] summary span{transform:rotate(45deg)}
 <script>
 (function(){
   var WA='212625806881';
-  var INDISPONIBLES=[];
+  var INDISPONIBLES=['2027-02-08','2027-02-09','2027-02-10','2027-02-11','2027-02-12','2027-02-13','2027-02-14','2027-02-15','2027-02-16','2027-02-17','2027-02-18','2027-02-19','2027-02-20','2027-02-21','2027-02-22','2027-02-23','2027-02-24','2027-02-25','2027-02-26','2027-02-27','2027-02-28','2027-03-01','2027-03-02','2027-03-03','2027-03-04','2027-03-05','2027-03-06','2027-03-07','2027-03-08','2027-03-09']; // Ramadan 2027 (bloqué)
   function pad(n){return String(n).padStart(2,'0');}
   function cap(t){return t.charAt(0).toUpperCase()+t.slice(1);}
 
