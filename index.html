@@ -12,7 +12,7 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500;1,700;1,900&family=Great+Vibes&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500;1,700;1,900&family=Great+Vibes&family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
   --bg:#0b0b0e; --bg2:#101016; --card:#14141b; --card2:#1a1a22;
@@ -53,10 +53,10 @@ h2 em,h1 em{font-style:italic;font-weight:700;color:var(--gold2)}
 /* ---------- header ---------- */
 header{position:fixed;inset:0 0 auto 0;z-index:50;background:linear-gradient(to bottom,rgba(11,11,14,.92),rgba(11,11,14,.72));backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .hdr{display:flex;align-items:center;justify-content:space-between;gap:16px 28px;min-height:76px;padding-top:10px;padding-bottom:10px;flex-wrap:wrap}
-.logo{display:flex;align-items:center;gap:12px;color:var(--text);text-decoration:none}
+.logo{display:flex;flex-direction:column;align-items:center;gap:1px;color:var(--text);text-decoration:none;line-height:1}
 .logo svg{flex-shrink:0}
-.logo-name{font-family:var(--serif);font-weight:700;letter-spacing:.22em;font-size:20px;line-height:1}
-.logo-script{font-family:var(--script);color:var(--gold2);font-size:30px;line-height:1;margin-left:-4px}
+.logo-name{font-family:'Cinzel',serif;font-weight:700;letter-spacing:.2em;font-size:15px;padding-left:.2em;white-space:nowrap}
+.logo-sub{font-size:7.5px;font-weight:600;letter-spacing:.44em;padding-left:.44em;color:var(--gold-dim);text-transform:uppercase;margin-top:3px}
 nav.main{display:flex;flex-wrap:wrap;gap:4px 6px;align-items:center}
 nav.main a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:600;letter-spacing:.04em;padding:10px 13px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center;transition:color .2s,background .2s}
 nav.main a:hover{color:var(--text);background:rgba(255,255,255,.06)}
@@ -264,8 +264,9 @@ details.conditions[open] summary span{transform:rotate(45deg)}
 <header>
   <div class="wrap hdr">
     <a class="logo" href="#top" aria-label="Alae Zahar, accueil">
-      <svg width="46" height="23" viewBox="0 0 120 60" fill="none" stroke="#E9C46A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 44 C30 53 90 53 114 44 C100 39 20 39 6 44Z"/><path d="M34 43 C34 28 38 14 48 12 C54 11 58 18 60 18 C62 18 66 11 72 12 C82 14 86 28 86 43"/><path d="M35 36 C50 39 70 39 85 36"/></svg>
-      <span class="logo-name">ALAE</span><span class="logo-script">Zahar</span>
+      <svg width="62" height="32" viewBox="0 0 120 60" fill="none" stroke="#E9C46A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M38 36 C40 22, 42 12, 48 9 C52 7, 55 11, 57 15 C59 11, 62 7, 66 9 C72 12, 74 22, 76 36"/><path d="M6 36 Q57 29 108 36 Q106 45 86 46 L28 46 Q8 45 6 36 Z"/></svg>
+      <span class="logo-name">ALAE ZAHAR</span>
+      <span class="logo-sub">Live Music</span>
     </a>
     <nav class="main" aria-label="Navigation principale">
       <a href="#groupe">L’artiste</a>
@@ -287,6 +288,7 @@ details.conditions[open] summary span{transform:rotate(45deg)}
   <div class="wrap hero-inner">
     <span class="hero-badge"><i></i> Disponible pour vos événements — Maroc &amp; international</span>
     <h1>Alae <em>Zahar</em><span class="script-line">music has no borders</span></h1>
+    <svg width="120" height="62" viewBox="0 0 120 60" fill="none" stroke="#E9C46A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block;margin-top:22px;opacity:.92"><path d="M38 36 C40 22, 42 12, 48 9 C52 7, 55 11, 57 15 C59 11, 62 7, 66 9 C72 12, 74 22, 76 36"/><path d="M6 36 Q57 29 108 36 Q106 45 86 46 L28 46 Q8 45 6 36 Z"/></svg>
     <p>Chanteur &amp; guitariste live basé à Rabat. Flamenco, andalou, chaâbi, raï, rumba et oriental — chantés en arabe, espagnol, anglais et français, pour des soirées que vos invités n’oublient pas.</p>
     <div class="hero-ctas">
       <a class="btn btn-gold" href="#reservation">Vérifier votre date</a>
@@ -566,9 +568,10 @@ details.conditions[open] summary span{transform:rotate(45deg)}
   <div class="wrap">
     <div class="foot-grid">
       <div class="foot-brand">
-        <a class="logo" href="#top" aria-label="Alae Zahar, retour en haut">
-          <svg width="58" height="29" viewBox="0 0 120 60" fill="none" stroke="#E9C46A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 44 C30 53 90 53 114 44 C100 39 20 39 6 44Z"/><path d="M34 43 C34 28 38 14 48 12 C54 11 58 18 60 18 C62 18 66 11 72 12 C82 14 86 28 86 43"/><path d="M35 36 C50 39 70 39 85 36"/></svg>
-          <span class="logo-name" style="font-size:26px">ALAE</span><span class="logo-script" style="font-size:36px">Zahar</span>
+        <a class="logo" href="#top" aria-label="Alae Zahar, retour en haut" style="align-items:flex-start">
+          <svg width="88" height="45" viewBox="0 0 120 60" fill="none" stroke="#E9C46A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M38 36 C40 22, 42 12, 48 9 C52 7, 55 11, 57 15 C59 11, 62 7, 66 9 C72 12, 74 22, 76 36"/><path d="M6 36 Q57 29 108 36 Q106 45 86 46 L28 46 Q8 45 6 36 Z"/></svg>
+          <span class="logo-name" style="font-size:21px">ALAE ZAHAR</span>
+          <span class="logo-sub">Live Music</span>
         </a>
         <p>Chanteur, guitariste et live performer pour mariages, entreprises, hôtels, lounges et conventions. Basé à Rabat, disponible partout au Maroc et à l’international. WhatsApp : 06 25 80 68 81.</p>
         <div class="socials">
