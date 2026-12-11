@@ -745,7 +745,7 @@ details.conditions[open] summary span{transform:rotate(45deg)}
   }
   function selectTrack(i,btn){
     var tr=TRACKS[i];
-    var silent=tr.src!==featured.src;
+    var silent=tr.src!==featured.src&&tr.src!=='assets/scene.mp4';
     setPlayer(silent?tr:featured,!silent);
     frame.style.aspectRatio=silent?'4/5':'16/9';
     frame.classList.toggle('portrait',silent);
