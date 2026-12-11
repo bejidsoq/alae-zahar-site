@@ -740,13 +740,13 @@ details.conditions[open] summary span{transform:rotate(45deg)}
     vid.src=tr.src; vid.poster=tr.poster;
     vid.muted=!withSound; vid.removeAttribute('loop');
     vid.load();
-    if(withSound){ pTitle.textContent=tr.t; pDesc.textContent=tr.d; vid.play().catch(function(){}); }
+    pTitle.textContent=tr.t; pDesc.textContent=tr.d;
+    vid.play().catch(function(){});
   }
   function selectTrack(i,btn){
     var tr=TRACKS[i];
-    if(tr.src===featured.src){ setPlayer(featured,true); }
-    else { setPlayer(tr,false); }
     var silent=tr.src!==featured.src;
+    setPlayer(silent?tr:featured,!silent);
     frame.style.aspectRatio=silent?'4/5':'16/9';
     frame.classList.toggle('portrait',silent);
     pTag.className=silent?'silent-tag':'live-tag';
@@ -760,7 +760,7 @@ details.conditions[open] summary span{transform:rotate(45deg)}
       b.type='button'; b.className='track'+(i===0?' active':'');
       b.setAttribute('role','option'); b.setAttribute('aria-selected',i===0?'true':'false');
       var icon=tr.src===featured.src
-        ?'<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" fill="currentColor" stroke="none"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>'
+        ?'<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#17150f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" fill="#17150f" stroke="none"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>'
         :'<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg>';
       b.innerHTML='<span class="no">'+pad(i+1)+'</span><span><span class="t-title">'+tr.t+'</span><span class="t-sub">'+tr.s+'</span></span><span class="t-meta">'+tr.meta+'</span><span class="play">'+icon+'</span>';
       b.addEventListener('click',function(){selectTrack(i,b);});
