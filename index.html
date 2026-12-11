@@ -748,7 +748,7 @@ details.conditions[open] summary span{transform:rotate(45deg)}
     var hasSound = tr.src === featured.src || tr.src === 'assets/scene.mp4';
     setPlayer(tr, hasSound);
     var silent = !hasSound;
-    frame.style.aspectRatio=silent?'4/5':'16/9';
+    frame.style.aspectRatio=silent?'4/5':'auto';
     frame.classList.toggle('portrait',silent);
     pTag.className=silent?'silent-tag':'live-tag';
     pTag.innerHTML=silent?'Aperçu muet':'<i></i>Film live — avec le son';
