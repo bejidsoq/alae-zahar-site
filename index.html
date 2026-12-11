@@ -293,6 +293,20 @@ details.conditions[open] summary span{transform:rotate(45deg)}
 .reveal{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
 .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.marquee-track,.eq i,.next-gig .dot{animation:none}html{scroll-behavior:auto}}
+@media(max-width:640px){
+  h2{font-size:32px}
+  .wrap{padding:0 20px}
+  .hero{padding:100px 0 32px}
+  .hero h1{font-size:clamp(40px,12vw,64px)}
+  .live-grid,.about-grid,.cal-grid2,.resa-grid{gap:32px}
+  .plan{padding:24px 20px}
+  .resa-form-wrap{padding:24px}
+  .foot-in{gap:24px}
+  .hero-top{flex-direction:column;align-items:stretch;gap:24px}
+  .hero-side{max-width:none}
+  .hero-ctas{flex-direction:column}
+  .hero-ctas .btn{width:100%}
+}
 </style>
 </head>
 <body>
