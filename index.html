@@ -420,51 +420,47 @@ html,body{overflow-x:clip;max-width:100%}
 }
 
 /* ===== HEADER BAR REORGANIZED (desktop + tablet) ===== */
-/* Even 3-zone layout: brand left | nav center | actions right */
+/* All 5 nav items on ONE line: brand left | nav center | actions right */
 .topbar-in{
-  display:grid !important;
-  grid-template-columns: minmax(0,max-content) 1fr auto !important;
-  align-items:center !important;
-  gap:32px !important;
-  padding:10px 0 !important;
-  min-height:76px !important;
-}
-.brand{align-self:center !important;margin-right:8px}
-.topnav{
-  justify-self:center !important;
-  gap:6px 10px !important;
-  flex-wrap:wrap !important;
-  justify-content:center !important;
-}
-.topnav a{padding:10px 14px !important;font-size:14.5px !important;white-space:nowrap}
-.topbar-right{
-  justify-self:end !important;
   display:flex !important;
   align-items:center !important;
-  gap:14px !important;
+  justify-content:space-between !important;
+  gap:16px !important;
+  padding:8px 0 !important;
+  min-height:72px !important;
 }
-.top-phone{font-size:14.5px !important}
-.btn-sm{padding:10px 22px !important;font-size:14.5px !important}
+.brand{align-self:center !important;flex-shrink:0 !important}
+.topnav{
+  display:flex !important;
+  flex-wrap:nowrap !important;
+  justify-content:center !important;
+  align-items:center !important;
+  gap:2px !important;
+  flex-shrink:1 !important;
+  min-width:0 !important;
+}
+.topnav a{padding:8px 9px !important;font-size:13.5px !important;white-space:nowrap !important}
+.topbar-right{
+  display:flex !important;
+  align-items:center !important;
+  gap:10px !important;
+  flex-shrink:0 !important;
+}
+.top-phone{font-size:13px !important;white-space:nowrap !important}
+.btn-sm{padding:9px 16px !important;font-size:13.5px !important}
 .top-wa{width:44px !important;height:44px !important}
 
 /* Graceful collapse BEFORE the mobile hamburger zone */
-@media(max-width:1200px){
-  .topbar-in{gap:22px !important}
-  .topnav a{padding:10px 11px !important;font-size:13.5px !important}
+@media(max-width:1280px){
+  .topbar-in{gap:12px !important}
+  .topnav a{padding:8px 7px !important;font-size:13px !important}
+  .top-phone{font-size:12.5px !important}
+  .btn-sm{padding:9px 14px !important;font-size:13px !important}
 }
 @media(max-width:1080px){
-  .topbar-in{gap:16px !important;grid-template-columns:max-content 1fr auto !important}
-  .topnav a{font-size:13px !important;padding:10px 8px !important}
-  .top-phone{font-size:13px !important}
-  .btn-sm{padding:9px 16px !important;font-size:13px !important}
-}
-@media(max-width:940px){
-  .topbar-in{grid-template-columns:1fr auto auto !important;gap:12px !important}
-  .topnav{justify-self:stretch !important}
-}
-@media(max-width:640px){
-  .topbar-in{gap:8px !important;min-height:68px !important}
-  .topbar-right{gap:8px !important}
+  /* phone number hidden first, so nav keeps its single line */
+  .top-phone{display:none !important}
+  .topnav a{padding:8px 8px !important;font-size:13px !important}
 }
 </style>
 </head>
