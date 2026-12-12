@@ -247,7 +247,7 @@ section.block{padding:var(--space-xl) 0;border-bottom:1px solid var(--line)}
 .cal-day{height:47px;min-width:44px;border-radius:10px;border:1px solid var(--line2);background:transparent;color:var(--ink);font-weight:600;font-size:15px;cursor:pointer;flex-shrink:0;scroll-snap-align:start;touch-action:manipulation}
 .cal-day:hover:not(:disabled){border-color:var(--gold);color:var(--gold)}
 .cal-day.is-past{border-color:transparent;color:#c4bda7;cursor:not-allowed}
-.cal-day.is-busy{background:#ece7db;border-color:#c9c1a8;color:#a39d8b;text-decoration:line-through;cursor:not-allowed}
+.cal-day.is-busy{background:var(--ink);border-color:var(--ink);color:var(--paper);cursor:not-allowed}
 .cal-day.is-reserved{background:#e7dcc0;border-color:#8a6d2f;color:#5f4a1c;font-weight:700;cursor:not-allowed}
 .cal-day.is-chosen{background:var(--ink);border-color:var(--ink);color:var(--paper)}
 .cal-legend{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:13.5px;color:var(--muted);margin-top:18px}
@@ -693,7 +693,7 @@ html,body{overflow-x:clip;max-width:100%}
         <div class="cal-days" id="cal-grid"></div>
         <div class="cal-legend">
           <span><i style="border:1px solid var(--line2);background:transparent"></i>Disponible</span>
-          <span><i style="background:#e7dcc0;border:1px solid #8a6d2f"></i>Réservé</span>
+          <span><i style="background:var(--ink);border:1px solid var(--ink)"></i>Ramadan — Indisponible</span>
           <span><i style="background:var(--ink)"></i>Votre date</span>
         </div>
         <div class="cal-chosen" id="cal-chosen" hidden>
