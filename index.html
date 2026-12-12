@@ -247,7 +247,8 @@ section.block{padding:var(--space-xl) 0;border-bottom:1px solid var(--line)}
 .cal-day{height:47px;min-width:44px;border-radius:10px;border:1px solid var(--line2);background:transparent;color:var(--ink);font-weight:600;font-size:15px;cursor:pointer;flex-shrink:0;scroll-snap-align:start;touch-action:manipulation}
 .cal-day:hover:not(:disabled){border-color:var(--gold);color:var(--gold)}
 .cal-day.is-past{border-color:transparent;color:#c4bda7;cursor:not-allowed}
-.cal-day.is-busy{background:#f3ddd4;border-color:#e0b3a2;color:#8a3324;text-decoration:line-through;cursor:not-allowed}
+.cal-day.is-busy{background:#ece7db;border-color:#c9c1a8;color:#a39d8b;text-decoration:line-through;cursor:not-allowed}
+.cal-day.is-reserved{background:#e7dcc0;border-color:#8a6d2f;color:#5f4a1c;font-weight:700;cursor:not-allowed}
 .cal-day.is-chosen{background:var(--ink);border-color:var(--ink);color:var(--paper)}
 .cal-legend{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:13.5px;color:var(--muted);margin-top:18px}
 .cal-legend i{width:14px;height:14px;border-radius:4px;display:inline-block;vertical-align:-2px;margin-right:7px}
@@ -428,7 +429,7 @@ html,body{overflow-x:clip;max-width:100%}
       <span class="logo-name">ALAE ZAHAR</span>
       <span class="logo-sub">Live Music</span>
     </a>
-    <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="topnav"><span class="hamburger-line" aria-hidden="true"></span><span class="hamburger-line" aria-hidden="true"></span><span class="hamburger-line" aria-hidden="true"></span></button>
+    
     <nav class="topnav" aria-label="Navigation principale" id="topnav">
       <a href="#live"><b>01</b>Live</a>
       <a href="#artiste"><b>02</b>À propos</a>
@@ -439,6 +440,7 @@ html,body{overflow-x:clip;max-width:100%}
     <div class="topbar-right">
       <a class="top-phone" href="tel:+212625806881"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.8 19.8 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.9.6 2.8a2 2 0 0 1-.5 2.1L10.2 9.7a16 16 0 0 0 6 6l1.1-1.1a2 2 0 0 1 2.1-.5c.9.3 1.9.5 2.8.6a2 2 0 0 1 1.8 2.2z"/></svg>+212 6 25 80 68 81</a>
       <a class="top-wa" href="https://wa.me/212625806881" target="_blank" rel="noopener" aria-label="WhatsApp — 06 25 80 68 81"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2.6 22l5-1.3A10 10 0 1 0 12 2zm5.2 14a2 2 0 0 1-1.5 1.1c-.4.1-.9.2-1.3 0l-.3-.1a10 10 0 0 1-2.8-1.7 10.4 10.4 0 0 1-2-2.4c-.2-.4-.4-.7-.2-1.1l.4-.9c.1-.2.2-.2.4-.2h.6c.2 0 .4 0 .6.4l.9 2.2c.1.2.1.4 0 .6l-.4.6c-.1.2-.3.4-.1.6a8.2 8.2 0 0 0 3.7 2.3c.3.1.5 0 .6-.2l1-1.5c.2-.3.1-.5-.1-.6z"/></svg></a>
+      <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="topnav"><span class="hamburger-line" aria-hidden="true"></span><span class="hamburger-line" aria-hidden="true"></span><span class="hamburger-line" aria-hidden="true"></span></button>
       <a class="btn btn-dark btn-sm" href="#reservation">Réserver</a>
     </div>
   </div>
@@ -648,7 +650,7 @@ html,body{overflow-x:clip;max-width:100%}
         <div class="cal-days" id="cal-grid"></div>
         <div class="cal-legend">
           <span><i style="border:1px solid var(--line2);background:transparent"></i>Disponible</span>
-          <span><i style="background:#f3ddd4;border:1px solid #e0b3a2"></i>Ramadan (bloqué)</span>
+          <span><i style="background:#e7dcc0;border:1px solid #8a6d2f"></i>Réservé</span>
           <span><i style="background:var(--ink)"></i>Votre date</span>
         </div>
         <div class="cal-chosen" id="cal-chosen" hidden>
@@ -798,7 +800,10 @@ html,body{overflow-x:clip;max-width:100%}
 <script>
 (function(){
   var WA='212625806881';
-  var INDISPONIBLES=['2027-02-08','2027-02-09','2027-02-10','2027-02-11','2027-02-12','2027-02-13','2027-02-14','2027-02-15','2027-02-16','2027-02-17','2027-02-18','2027-02-19','2027-02-20','2027-02-21','2027-02-22','2027-02-23','2027-02-24','2027-02-25','2027-02-26','2027-02-27','2027-02-28','2027-03-01','2027-03-02','2027-03-03','2027-03-04','2027-03-05','2027-03-06','2027-03-07','2027-03-08','2027-03-09']; // Ramadan 2027 (bloqué)
+  /* Jours réservés par un client (affichés en or) — AJOUTEZ VOS DATES ICI : */
+  var RESERVES=[]; // ex: '2026-12-20','2026-12-31'
+  /* Jours indisponibles (affichés neutres, sans raison) — AJOUTEZ VOS DATES ICI : */
+  var INDISPONIBLES=[2027-02-08];
   function pad(n){return String(n).padStart(2,'0');}
   function cap(t){return t.charAt(0).toUpperCase()+t.slice(1);}
 
@@ -979,11 +984,11 @@ html,body{overflow-x:clip;max-width:100%}
     var lead=(first.getDay()+6)%7, count=new Date(y,m+1,0).getDate();
     for(var i=0;i<lead;i++){grid.appendChild(document.createElement('span'));}
     for(var d=1;d<=count;d++){
-      var iso=y+'-'+pad(m+1)+'-'+pad(d), day=new Date(y,m,d), past=day<today, busy=INDISPONIBLES.indexOf(iso)!==-1, on=chosenDate===iso;
+      var iso=y+'-'+pad(m+1)+'-'+pad(d), day=new Date(y,m,d), past=day<today, reserved=RESERVES.indexOf(iso)!==-1, busy=!reserved&&INDISPONIBLES.indexOf(iso)!==-1, on=chosenDate===iso;
       var b=document.createElement('button'); b.type='button'; b.textContent=d;
-      b.className='cal-day'+(past?' is-past':busy?' is-busy':on?' is-chosen':'');
-      b.disabled=past||busy;
-      b.setAttribute('aria-label',d+' '+(past?'passé':busy?'indisponible':'disponible'));
+      b.className='cal-day'+(past?' is-past':reserved?' is-reserved':busy?' is-busy':on?' is-chosen':'');
+      b.disabled=past||busy||reserved;
+      b.setAttribute('aria-label',d+' '+(past?'passé':reserved?'réservé':busy?'indisponible':'disponible'));
       (function(iso){b.addEventListener('click',function(){choose(iso);});})(iso);
       grid.appendChild(b);
     }
