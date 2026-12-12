@@ -247,7 +247,7 @@ section.block{padding:var(--space-xl) 0;border-bottom:1px solid var(--line)}
 .cal-day{height:47px;min-width:44px;border-radius:10px;border:1px solid var(--line2);background:transparent;color:var(--ink);font-weight:600;font-size:15px;cursor:pointer;flex-shrink:0;scroll-snap-align:start;touch-action:manipulation}
 .cal-day:hover:not(:disabled){border-color:var(--gold);color:var(--gold)}
 .cal-day.is-past{border-color:transparent;color:#c4bda7;cursor:not-allowed}
-.cal-day.is-busy{background:var(--ink);border-color:var(--ink);color:var(--paper);cursor:not-allowed}
+.cal-day.is-busy{background:var(--gold);border-color:var(--gold);color:#fff;cursor:not-allowed}
 .cal-day.is-reserved{background:#e7dcc0;border-color:#8a6d2f;color:#5f4a1c;font-weight:700;cursor:not-allowed}
 .cal-day.is-chosen{background:var(--ink);border-color:var(--ink);color:var(--paper)}
 .cal-legend{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:13.5px;color:var(--muted);margin-top:18px}
@@ -275,7 +275,7 @@ section.block{padding:var(--space-xl) 0;border-bottom:1px solid var(--line)}
 .resa-title{margin:7px 0 6px;font-size:26px;font-weight:600;letter-spacing:-.02em}
 .resa-sub{color:var(--muted);font-size:14.5px;line-height:1.55;margin:0 0 20px}
 .resa-photo{position:relative;min-height:460px;background:#14120d}
-.resa-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block;filter:grayscale(1) contrast(1.05)}
+.resa-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block;filter:grayscale(100%) contrast(1.05)}
 .resa-caption{position:absolute;left:0;right:0;bottom:0;margin:0;padding:64px 28px 24px;color:#fff;background:linear-gradient(180deg,rgba(10,9,6,0),rgba(10,9,6,.82))}
 .resa-caption b{display:block;font-family:var(--cinzel);font-size:17px;letter-spacing:.26em;text-transform:uppercase}
 .resa-caption span{display:block;margin-top:6px;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
@@ -693,7 +693,7 @@ html,body{overflow-x:clip;max-width:100%}
         <div class="cal-days" id="cal-grid"></div>
         <div class="cal-legend">
           <span><i style="border:1px solid var(--line2);background:transparent"></i>Disponible</span>
-          <span><i style="background:#17150f;border:1px solid #17150f"></i>Indisponible</span>
+          <span><i style="background:#8a6d2f;border:1px solid #8a6d2f"></i>Bloqué</span>
           <span><i style="background:var(--ink)"></i>Votre date</span>
         </div>
         <div class="cal-chosen" id="cal-chosen" hidden>
@@ -846,7 +846,7 @@ html,body{overflow-x:clip;max-width:100%}
   /* Jours réservés par un client (affichés en or) — AJOUTEZ VOS DATES ICI : */
   var RESERVES=[]; // ex: '2026-12-20','2026-12-31'
   /* Jours indisponibles (affichés neutres, sans raison) — AJOUTEZ VOS DATES ICI : */
-  var INDISPONIBLES=['2027-02-07', '2027-02-08', '2027-02-09', '2027-02-10', '2027-02-11', '2027-02-12', '2027-02-13', '2027-02-14', '2027-02-15', '2027-02-16', '2027-02-17', '2027-02-18', '2027-02-19', '2027-02-20', '2027-02-21', '2027-02-22', '2027-02-23', '2027-02-24', '2027-02-25', '2027-02-26', '2027-02-27', '2027-02-28', '2027-03-01', '2027-03-02', '2027-03-03', '2027-03-04', '2027-03-05', '2027-03-06', '2027-03-07', '2027-03-08', '2027-03-09', '2027-03-10', '2027-03-11']; // jours indisponibles (affichage neutre, sans raison)
+  var INDISPONIBLES=['2027-02-08','2027-02-09','2027-02-10','2027-02-11','2027-02-12','2027-02-13','2027-02-14','2027-02-15','2027-02-16','2027-02-17','2027-02-18','2027-02-19','2027-02-20','2027-02-21','2027-02-22','2027-02-23','2027-02-24','2027-02-25','2027-02-26','2027-02-27','2027-02-28','2027-03-01','2027-03-02','2027-03-03','2027-03-04','2027-03-05','2027-03-06','2027-03-07','2027-03-08','2027-03-09']; // jours bloqués (affichage neutre, sans raison)
   function pad(n){return String(n).padStart(2,'0');}
   function cap(t){return t.charAt(0).toUpperCase()+t.slice(1);}
 
@@ -1031,7 +1031,7 @@ html,body{overflow-x:clip;max-width:100%}
       var b=document.createElement('button'); b.type='button'; b.textContent=d;
       b.className='cal-day'+(past?' is-past':reserved?' is-reserved':busy?' is-busy':on?' is-chosen':'');
       b.disabled=past||busy||reserved;
-      b.setAttribute('aria-label',d+' '+(past?'passé':reserved?'réservé':busy?'indisponible':'disponible'));
+      b.setAttribute('aria-label',d+' '+(past?'passé':reserved?'réservé':busy?'bloqué':'disponible'));
       (function(iso){b.addEventListener('click',function(){choose(iso);});})(iso);
       grid.appendChild(b);
     }
