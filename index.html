@@ -404,6 +404,19 @@ html,body{overflow-x:clip;max-width:100%}
   .hero h1{font-size:clamp(42px,13vw,64px)}
   .topnav{padding:14px 20px}
 }
+
+/* ===== INLINE VIDEO UNDER TAPPED ITEM (mobile) ===== */
+@media(max-width:900px){
+  .player{display:none}
+  .player.is-inline{
+    display:block;width:100%;opacity:1 !important;transform:none !important;
+    margin:14px 0 20px;animation:playerIn .35s ease both;
+  }
+  .player.is-inline .player-frame{margin:0 auto}
+  .player.is-inline .player-frame.portrait{max-width:400px}
+  .player.is-inline .player-panel{padding:14px 16px}
+  @keyframes playerIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+}
 </style>
 </head>
 <body>
@@ -902,6 +915,29 @@ html,body{overflow-x:clip;max-width:100%}
     pTitle.textContent=tr.t; pDesc.textContent=tr.d;
     document.querySelectorAll('.track').forEach(function(x){x.classList.toggle('active',x===btn);x.setAttribute('aria-selected',x===btn?'true':'false');});
   }
+  /* ---- inline player (mobile): video opens right under the tapped item ---- */
+  var playerEl=document.querySelector('.player');
+  var playerHome=(playerEl&&playerEl.parentNode)?playerEl.parentNode:null;
+  var mqMobile=window.matchMedia('(max-width: 900px)');
+  function openInline(btn){
+    if(!playerEl||!btn||!btn.parentNode) return;
+    if(btn.nextSibling!==playerEl) btn.parentNode.insertBefore(playerEl,btn.nextSibling);
+    playerEl.classList.add('in','is-inline');
+    setTimeout(function(){
+      var y=playerEl.getBoundingClientRect().top+window.scrollY-84;
+      window.scrollTo({top:Math.max(y,0),behavior:'smooth'});
+    },60);
+  }
+  function closeInline(){
+    if(!playerEl) return;
+    playerEl.classList.remove('is-inline');
+    if(vid) vid.pause();
+    if(playerHome) playerHome.appendChild(playerEl);
+  }
+  function onMqChange(e){ if(!e.matches) closeInline(); }
+  if(mqMobile.addEventListener) mqMobile.addEventListener('change',onMqChange);
+  else if(mqMobile.addListener) mqMobile.addListener(onMqChange);
+
   if(listEl){
     TRACKS.forEach(function(tr,i){
       var b=document.createElement('button');
@@ -909,7 +945,17 @@ html,body{overflow-x:clip;max-width:100%}
       b.setAttribute('role','option'); b.setAttribute('aria-selected',i===0?'true':'false');
       var icon='<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg>';
       b.innerHTML='<span class="no">'+pad(i+1)+'</span><span><span class="t-title">'+tr.t+'</span><span class="t-sub">'+tr.s+'</span></span><span class="t-meta">'+tr.meta+'</span><span class="play">'+icon+'</span>';
-      b.addEventListener('click',function(){selectTrack(i,b);});
+      b.addEventListener('click',function(){
+        var wasActive=b.classList.contains('active');
+        var wasOpen=playerEl&&playerEl.classList.contains('is-inline');
+        if(mqMobile.matches&&wasActive&&wasOpen){
+          b.classList.remove('active'); b.setAttribute('aria-selected','false');
+          closeInline();
+          return;
+        }
+        selectTrack(i,b);
+        if(mqMobile.matches) openInline(b);
+      });
       listEl.appendChild(b);
     });
     /* first row = the sound film */
