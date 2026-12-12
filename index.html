@@ -113,7 +113,7 @@ button, a, [role="button"], input[type="checkbox"], input[type="radio"], select 
 .hero-role{font-size:clamp(16px,2.2vw,21px);color:var(--ink2);font-weight:500;letter-spacing:.01em;margin-top:16px;line-height:1.45}
 .hero-role .gold{color:var(--gold);font-weight:600}
 .hero h1{font-size:clamp(58px,10.5vw,128px);font-weight:600;overflow-wrap:anywhere}
-.hero h1 .thin{color:var(--faint)}
+.hero h1 .thin{color:var(--gold)}
 .hero-side{max-width:340px;width:100%;padding-top:6px}
 .hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
 @media(max-width:640px){.hero-ctas{flex-direction:column}.hero-ctas .btn{width:100%}}
@@ -462,6 +462,35 @@ html,body{overflow-x:clip;max-width:100%}
   .top-phone{display:none !important}
   .topnav a{padding:8px 8px !important;font-size:13px !important}
 }
+
+/* ===== HAMBURGER CLOSE FIX + FOOTER CREDIT ===== */
+.nav-toggle{flex-direction:column;gap:6px;width:44px;height:44px;flex:0 0 44px}
+.hamburger-line{flex-shrink:0}
+@media(max-width:940px){
+  .topnav{display:none !important}
+  .topnav.is-open{display:flex !important;flex-direction:column;align-items:stretch}
+}
+body.menu-open{overflow:hidden !important}
+/* Hamburger visual state when menu is open */
+.nav-toggle.nav-open .hamburger-line:nth-child(1){
+  transform:translateY(8px) rotate(45deg) !important;
+}
+.nav-toggle.nav-open .hamburger-line:nth-child(2){
+  opacity:0 !important;
+}
+.nav-toggle.nav-open .hamburger-line:nth-child(3){
+  transform:translateY(-8px) rotate(-45deg) !important;
+}
+.credit-bar{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:28px;padding-top:18px;
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 16px;
+  font-size:13px;color:#8d8772;
+}
+.credit-bar .credit-label{font-size:13px;color:#8d8772}
+.credit-bar .credit-logo{display:inline-flex;align-items:center}
+.credit-bar .credit-logo svg{height:24px;width:auto;display:block}
+.credit-bar a{color:#b08d3e;text-decoration:none;font-weight:600;font-size:13px}
+.credit-bar a:hover{text-decoration:underline}
 </style>
 </head>
 <body>
@@ -837,6 +866,13 @@ html,body{overflow-x:clip;max-width:100%}
       <span>© 2026 ALAE ZAHAR — Tous droits réservés.</span>
       <span>Rabat · Maroc &amp; international</span>
     </div>
+    <div class="credit-bar">
+      <span class="credit-label">Made by</span>
+      <span class="credit-logo">
+        <svg width="24" height="24" viewBox="0 0 1081 1152" fill="none" aria-hidden="true"><g transform="translate(64 64) scale(1.8686131386861313) translate(-170 -149)" fill="#FF6A1A"><path d="M172 151H500C590 151 674 248 674 354C674 440 624 489 566 531L501 466C541 449 577 410 577 352C577 290 541 246 500 246H267Z"/><path d="M341 403L351 393L661 695H532L341 524Z"/></g></svg>
+      </span>
+      <a href="https://rhetoritech.com" target="_blank" rel="noopener">rhetoritech.com</a>
+    </div>
   </div>
 </footer>
 
@@ -870,8 +906,9 @@ html,body{overflow-x:clip;max-width:100%}
     function openMenu(){
       topnav.classList.add('is-open');
       navToggle.setAttribute('aria-expanded','true');
+      navToggle.classList.add('nav-open');
       lastFocused=document.activeElement;
-      document.body.style.overflow='hidden';
+      document.body.classList.add('menu-open');
       var firstLink=topnav.querySelector('a,button');
       if(firstLink) firstLink.focus();
       document.addEventListener('keydown',onKeydown);
@@ -879,7 +916,8 @@ html,body{overflow-x:clip;max-width:100%}
     function closeMenu(){
       topnav.classList.remove('is-open');
       navToggle.setAttribute('aria-expanded','false');
-      document.body.style.overflow='';
+      navToggle.classList.remove('nav-open');
+      document.body.classList.remove('menu-open');
       if(lastFocused) lastFocused.focus();
       document.removeEventListener('keydown',onKeydown);
     }
